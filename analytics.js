@@ -109,3 +109,12 @@
     setup();
   }
 })();
+document.addEventListener("click", function (event) {
+  const link = event.target.closest("a[href]");
+  if (!link) return;
+  if (!link.pathname.endsWith("/Shlom_Bayt.pdf")) return;
+  if (localStorage.getItem("analytics_consent_v1") !== "yes") return;
+  if (typeof window.ym === "function") {
+    window.ym(115209767, "file", link.href);
+  }
+});
