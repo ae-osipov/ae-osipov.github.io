@@ -1,0 +1,16 @@
+/* Общие правила чтения статей. Индивидуальный дизайн страниц сохранён. */
+@media screen {
+  article p:not(.author):not(.article-signature):not(.subtitle):not(.sub):not(.hebrew):not(.note) {
+    text-align: justify;
+    hyphens: auto;
+    overflow-wrap: break-word;
+    word-spacing: normal;
+  }
+}
+@media screen and (max-width: 600px) {
+  article p:not(.author):not(.article-signature):not(.subtitle):not(.sub):not(.hebrew):not(.note) {
+    text-align: left;
+    hyphens: none;
+    word-spacing: normal;
+  }
+}
