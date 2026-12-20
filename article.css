@@ -15,3 +15,12 @@ hyphens: auto;
     word-spacing: normal;
   }
 }
+body:has(article) {
+  background: #fff !important;
+}
+article {
+  background: #fff !important;
+  color: #111 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
