@@ -9,8 +9,9 @@
 }
 @media screen and (max-width: 600px) {
   article p:not(.author):not(.article-signature):not(.subtitle):not(.sub):not(.hebrew):not(.note) {
-    text-align: left;
-    hyphens: none;
+    text-align: justify;
+hyphens: auto;
+    
     word-spacing: normal;
   }
 }
