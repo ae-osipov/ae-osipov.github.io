@@ -51,11 +51,14 @@
 <input id="qa-search" class="qa-search" type="search" placeholder="Например: доверие, семья, уважение" autocomplete="off">
 <div class="qa-topics" role="group" aria-label="Темы вопросов" id="qa-topics">
 <button class="qa-topic" type="button" data-topic="all" aria-pressed="true">Все вопросы</button>
-<button class="qa-topic" type="button" data-topic="shlom" aria-pressed="false">Шлом-байт и психология отношений</button>
+<button class="qa-topic" type="button" data-topic="shlom" aria-pressed="false">Шлом-байт</button>
 <button class="qa-topic" type="button" data-topic="musar" aria-pressed="false">Мусар</button>
 <button class="qa-topic" type="button" data-topic="hashkafa" aria-pressed="false">Ашкафа</button>
 <button class="qa-topic" type="button" data-topic="teshuva" aria-pressed="false">Тшува</button>
+<button class="qa-topic" type="button" data-topic="psychology" aria-pressed="false">Психология</button>
 <button class="qa-topic" type="button" data-topic="values" aria-pressed="false">Еврейские ценности</button>
+<button class="qa-topic" type="button" data-topic="parables" aria-pressed="false">Притчи</button>
+<button class="qa-topic" type="button" data-topic="wisdom" aria-pressed="false">Еврейская мудрость</button>
 </div>
 <a id="qa-ask" class="qa-action" aria-disabled="true">Задать вопрос автору</a>
 <p id="qa-connection" class="qa-status" hidden>Приём вопросов пока не подключён.</p>
@@ -65,6 +68,10 @@
 <div id="qa-list"></div>
 </section>
 <p class="qa-note">Ответы автора носят духовно-просветительский характер и не заменяют профессиональную психологическую помощь или консультацию раввина по вопросам Галахи.</p>
+
+
+
+
 </main>
 <footer class="site-footer"><div class="container footer-inner">
 <div class="copyright"><p>© 2026 Ариэль-Эльханан Осипов</p><p>Все права защищены.</p></div>
@@ -72,7 +79,7 @@
 <script>
 /* Настройка выполняется один раз после подключения сервера приёма вопросов. */
 const QA_PUBLIC_URL = "https://script.google.com/macros/s/AKfycbyjydbmTMTo4MoaLTh5atLfsu8DzgICAe2g81ClDHAd7kevLjT1jzyyb3IxiJ3xr9Vu/exec";
-const QA_LABELS = Object.freeze({shlom:"Шлом-байт и психология отношений",musar:"Мусар",hashkafa:"Ашкафа",teshuva:"Тшува",values:"Еврейские ценности"});
+const QA_LABELS = Object.freeze({shlom:"Шлом-байт",musar:"Мусар",hashkafa:"Ашкафа",teshuva:"Тшува",psychology:"Психология",values:"Еврейские ценности",parables:"Притчи",wisdom:"Еврейская мудрость"});
 const qaSearch=document.getElementById("qa-search"),qaList=document.getElementById("qa-list"),qaStatus=document.getElementById("qa-status"),qaAsk=document.getElementById("qa-ask");
 let qaItems=[], qaTopic="all", qaLoaded=false;
 const qaNorm=s=>String(s||"").toLocaleLowerCase("ru").replace(/ё/g,"е").replace(/[^\p{L}\p{N}\s]/gu," ").replace(/\s+/g," ").trim();
