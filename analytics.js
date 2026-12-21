@@ -118,3 +118,30 @@ document.addEventListener("click", function (event) {
     window.ym(115209767, "file", link.href);
   }
 });
+
+/* Общая навигация: независимо от согласия на аналитику. */
+(() => {
+  "use strict";
+
+  function addQuestionMenu() {
+    document.querySelectorAll(".site-header nav, .site-footer nav").forEach(nav => {
+      const links = Array.from(nav.querySelectorAll("a[href]"));
+      if (links.some(link => link.origin === location.origin && link.pathname === "/vopros-otvet.html")) return;
+      const reviews = links.find(link => link.origin === location.origin && link.pathname === "/reviews.html");
+      const publications = links.find(link => link.origin === location.origin && link.pathname === "/publications.html");
+      if (!reviews || !publications) return;
+
+      const link = document.createElement("a");
+      link.href = "/vopros-otvet.html";
+      link.textContent = "Вопрос — ответ";
+      if (location.pathname === "/vopros-otvet.html") link.setAttribute("aria-current", "page");
+      reviews.before(link);
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", addQuestionMenu);
+  } else {
+    addQuestionMenu();
+  }
+})();
