@@ -24,3 +24,14 @@ article {
   border: none !important;
   box-shadow: none !important;
 }
+article h1 {
+  color: #111 !important;
+  text-align: center !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 30px !important;
+  line-height: 1.25 !important;
+}
+article h2 {
+  color: #111 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
