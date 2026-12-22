@@ -61,62 +61,14 @@ body.page-article,.page-article #main,.article-paper{background:white!important}
 </style>
 <link rel="stylesheet" href="article.css?v=2062">
 <style>
-/* Книжное оформление статьи: настройки действующего сайта, продублированные для автономного чтения. */
 @media screen {
-  body.page-article, body.page-article #main, body.page-article .article-shell { background:#fff !important; color:#111 !important; }
-  body.page-article { margin:0; min-height:100vh; display:flex; flex-direction:column; }
-  body.page-article #main { flex:1; }
-  body.page-article .site-header, body.page-article .article-breadcrumb, body.page-article .site-footer { display:none !important; }
-  body.page-article .article-shell { box-sizing:border-box; width:100% !important; padding:0 !important; margin:0 auto; }
-  body.page-article article.article-paper { box-sizing:border-box; background:#fff !important; color:#111 !important; border:none !important; border-radius:0 !important; box-shadow:none !important; width:100% !important; max-width:800px !important; margin:0 auto !important; padding:26px 18px !important; font-family:Georgia,'Times New Roman',serif !important; }
-  body.page-article article.article-paper h1 { color:#111 !important; font-family:Georgia,'Times New Roman',serif !important; text-align:center !important; font-weight:700; font-size:30px !important; line-height:1.25 !important; margin:0 0 28px !important; text-wrap:balance; overflow-wrap:break-word; }
-  body.page-article article.article-paper h2 { color:#111 !important; font-family:Georgia,'Times New Roman',serif !important; font-weight:400; font-size:23px !important; line-height:1.3 !important; margin:27px 0 11px; }
-  body.page-article article.article-paper p { color:#111 !important; font-family:Georgia,'Times New Roman',serif !important; font-size:18px !important; line-height:1.55 !important; margin:0 0 14px !important; text-align:justify !important; text-wrap:pretty; hyphens:auto; overflow-wrap:break-word; word-spacing:normal; }
-  body.page-article article.article-paper p.author { text-align:right !important; font-weight:700; hyphens:none; }
-  body.page-article article.article-paper p.article-dialogue, body.page-article article.article-paper p.note, body.page-article article.article-paper p.article-source { text-align:left !important; }
-  body.page-article article.article-paper .article-source { margin-bottom:8px !important; }
-  body.page-article article.article-paper a { color:inherit !important; text-decoration:none !important; }
-  body.page-article article.article-paper hr { display:none !important; }
-  body.page-article .article-return { box-sizing:border-box; max-width:800px; width:100%; min-height:44px; margin:0 auto 20px; padding:0 18px; display:flex; align-items:center; font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif; color:#76562d; text-decoration:none; overflow-wrap:break-word; }
-  body.page-article .skip { position:absolute; left:8px; top:-100px; }
-  body.page-article .skip:focus { top:8px; background:white; padding:10px; }
-}
-@media screen and (max-width:600px) {
-  body.page-article article.article-paper { padding:24px 16px !important; }
-  body.page-article article.article-paper p { font-size:16px !important; }
-  body.page-article .article-return { padding:0 16px; }
-}
-@media screen and (min-width:900px) {
-  body.page-article article.article-paper h1 { font-size:36px !important; }
-}
-@media print {
-  .article-paper p.author { text-align:right; font-weight:700; }
-  .article-paper p.article-dialogue, .article-paper p.note, .article-paper p.article-source { text-align:left; }
-  .article-paper hr { display:none; }
-}
-</style>
-
-<style>
-/* Обычный перенос слов во всей статье; на небольших экранах без растягивания пробелов. */
-article.article-paper { --article-paragraph-align: left; }
-@media screen and (min-width: 760px), print {
-  article.article-paper { --article-paragraph-align: justify; }
-}
-@media screen and (max-width: 759px) {
-  body.page-article article.article-paper p:not(.author) {
-    text-align: left !important;
-    text-align-last: left !important;
+  .page-article .article-shell {
+    width: 100% !important;
+    padding: 0 !important;
   }
-}
-</style>
-
-<style>
-@media screen and (max-width:759px) {
-  article.article-paper p .article-soft-space {
-    display:inline !important;
-    white-space:normal !important;
-    letter-spacing:normal !important;
-  }
+  .article-paper p.author { font-weight: 700; }
+  .article-paper p.note { text-align: left; }
+  .article-paper p.article-dialogue { text-wrap: wrap; hyphens: auto; }
 }
 </style>
 </head>
@@ -131,69 +83,69 @@ article.article-paper { --article-paragraph-align: left; }
 <nav class="article-breadcrumb" aria-label="Расположение страницы"><a href="publications.html">Публикации</a><span aria-hidden="true">/</span><a href="publications-shlom-bayt.html">Шлом-байт</a></nav>
 <article class="article-paper">
 <h1>Что важнее в семье — быть правым или сохранить шлом-байт?</h1>
-<p class="author" style="text-align:right!important;text-align-last:right!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:none!important">Осипов Ариэль-Эльханан</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Когда Давид и Рахель подошли к школьному залу, сын уже сидел в коридоре со своим учителем. Увидев родителей, он улыбнулся, потом вдруг посерьёзнел.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— А вы слышали, как я играл?</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давид не знал, что ответить. Несколько недель мальчик разучивал пьесу на фортепиано и каждый вечер просил родителей послушать его. Они обещали прийти на выступление.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Мы немного опоздали, — сказала Рахель.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давид достал телефон.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Я же говорил тебе, что концерт начинается в шесть. Вот сообщение учителя.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Рахель посмотрела на экран. Ещё дома она уверяла мужа, что начало в половине седьмого. Теперь всё стало ясно. Ей и самой было тяжело оттого, что они опоздали, а тут ещё сын стоял рядом и слушал их разговор.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Ну что теперь? Я ошиблась. Ты доволен?</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Дело не в том, доволен я или нет. Просто в следующий раз слушай, что тебе говорят.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">По дороге домой Давид вспомнил, как ещё вчера сын попросил его непременно прийти к началу концерта. Ему было жаль, что они пропустили выступление. Ведь этого можно было избежать. И от этой мысли он сердился на жену ещё сильнее.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Рахель несколько раз обернулась к сыну. Она хотела спросить, как он сыграл, но почему-то не решалась. Ей и самой хотелось вернуться на час назад, снова оказаться дома и просто проверить время. Когда они подъехали к дому, она заметила, что сын так и не рассказал им о своём выступлении.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Время начала концерта указано в сообщении учителя. Здесь спорить не о чем. Но если спросить Давида и Рахель, почему каждый из них вернулся домой с обидой, мы, скорее всего, услышим две разные истории.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Бывает, на работе человек спокойно говорит коллеге: «Да, ты прав, я не заметил». А дома ему трудно произнести те же слова. Для него многое значит мнение близких. Давиду хотелось, чтобы жена доверяла его словам. Рахели было важно чувствовать, что муж считается с ней. И порой за самым обыкновенным замечанием мы слышим то, чего боимся: близкий человек стал хуже о нас думать.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давид и прежде замечал, что жена не всегда прислушивается к его мнению. А Рахель помнила случаи, когда муж напоминал ей о чём-то, что произошло неделю назад и, казалось, уже было забыто. Она не говорила ему, как её это задевает. В школьном коридоре к сегодняшней обиде прибавились и прежние.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Рахель ведь уже сказала мужу, что ошиблась. Чего же он ещё ждал от неё? Возможно, других слов: «Ты был прав, мне следовало тебя послушать». Услышав это, Давид, вероятно, почувствовал бы, что с его мнением считаются. О концерте уже почти не говорили.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давиду стоило бы подумать, почему ему было так важно услышать именно эти слова. С подобных вопросов к самому себе начинается путь в пространстве «Я» моей концепции «Четыре пространства шлом-байт». Исправление мидот (качеств характера) помогает человеку замечать свои недостатки даже тогда, когда другой действительно оказался неправ.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">В «Гилхот Деот» (2:3) Рамбам особенно строго предостерегает человека от гордыни и гнева. Эти слова легко принять за чтением книги. Гораздо труднее вспомнить о них, когда мне кажется, что в обстоятельствах моей жизни гнев вполне оправдан.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Может быть, Давиду следовало раньше рассказать жене, что его беспокоит. Они могли бы поговорить об этом дома, когда никто никуда не спешил. Если же человек долго молчит о том, что ему неприятно, случается, что он высказывает всё разом при первом удобном случае. А супруг даже не понимает, отчего вдруг столько раздражения.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">«Ты доволен?» — спросила Рахель. Думаю, вряд ли она сама хотела задеть мужа. Ей было стыдно перед сыном, но вместо того, чтобы сказать об этом, она ответила сердито. И над этим ей тоже стоит задуматься. Можно было признать, что Давид предупреждал её, и отдельно сказать ему, что ей неприятно выслушивать упрёки при ребёнке.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Есть ещё то, чего Давид в тот вечер не заметил. Что переживала Рахель, глядя на сына? Если я знаю, в чём ошибся близкий, это ещё не значит, что я знаю, что он чувствует. Так я понимаю одну из сторон пространства «Ты» — умение видеть рядом с собой другого человека и беречь его достоинство.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">В Торе сказано: «Не причиняйте друг другу обиды» (Ваикра 25:17; смысловой перевод). Мудрецы в трактате Бава Меция (58б) объясняют, что здесь речь идёт об онаат дварим — причинении боли словами. В «Шульхан арух» (Хошен мишпат 228:1, 3) рав Йосеф Каро приводит этот запрет и особо предостерегает мужа от слов, причиняющих боль жене.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Знакомого человека мы иногда боимся поправить при посторонних. Даже если его ошибка очевидна, ждём, когда останемся с ним наедине. Мне бы хотелось, чтобы такое же внимание друг к другу супруги сохраняли и спустя много лет совместной жизни, когда давно знают привычки и слабости друг друга.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Когда Давид сказал жене: «В следующий раз слушай, что тебе говорят», она услышала при сыне слова, с которыми обычно взрослые обращаются к детям. Оставшись вдвоём, супруги могли бы обсудить опоздание совсем иначе.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Рав Элиэзер Папо в книге «Пеле Йоэц», в разделе «Любовь между мужем и женой» (4:2), наставляет мужа, которому трудно с характером жены, сохранять самообладание, не унижать её и обращаться к ней с замечанием мягко. Для меня особенно важно, что уважение к жене здесь не ставится в зависимость от того, согласен ли с ней муж.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">О времени концерта поговорить было нужно. Только зачем именно там, перед сыном?</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">После возвращения домой Давид спросил сына, почему тот такой тихий. Мальчик пожал плечами:</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Я думал, вы придёте раньше.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Рахель ушла на кухню. Давиду хотелось поговорить с ней, но он не пошёл следом. Почему он должен первым мириться? Ведь ошибся не он.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Раньше, если что-нибудь случалось, они могли обсудить это за чашкой чая. А теперь даже о том, что волновало их обоих, было трудно заговорить. В моей книге пространство их отношений называется «Мы». В нём особенно важно доверие: могу ли я признаться близкому в своей ошибке и рассказать ему о том, что меня огорчает?</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Если через несколько дней Рахель опять в чём-нибудь ошибётся, она, возможно, начнёт оправдываться ещё прежде, чем муж успеет что-либо сказать. Ведь ей памятен тот разговор в школе. Давид решит, что она опять не хочет признавать своей ошибки. Ему и в голову может не прийти, что её пугает предстоящий разговор.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давиду будет всё труднее сохранять терпение, а Рахель станет реже говорить с ним откровенно. Не справившись с собственным раздражением («Я»), Давид причинил боль жене («Ты»), и, если подобное обращение станет привычным, пострадает доверие между супругами («Мы»).</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">С годами супруги могут привыкнуть к подобному обращению настолько, что, даже не ссорясь, начинают избегать некоторых тем.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давид хотел, чтобы жена уважала его. Это естественное желание. Но вспомнил ли он, думая о собственном каводе (уважении), что его жена нуждается в уважении не меньше?</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Пророк Зхарья говорит: «Любите истину и мир» (Зхарья 8:19; перевод заключительных слов стиха с иврита). В этих словах мне дорого то, что истина и мир стоят рядом.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давиду вовсе не нужно было соглашаться с тем, что концерт начался в половине седьмого. Он мог говорить правду, не унижая жену. Перед Всевышним ему предстоит отвечать и за то, как он поступил с близким человеком, даже если его слова о времени концерта были верны. Если же разногласия супругов касаются исполнения заповедей, им следует обратиться за разъяснением к раввину: ради согласия нельзя отказываться от требований Торы.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">В том разговоре пострадали не только отношения Давида и Рахели. Рядом с ними стоял сын. Ему хотелось рассказать родителям, как он сыграл. А пришлось слушать, по чьей вине они опоздали. Так разногласие между супругами затронуло и четвёртое пространство шлом-байт — «Наша жизнь». К нему относятся общий дом, дети, обязанности супругов, духовная жизнь семьи и её будущее.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Дети учатся у нас не только тому, как следует поступать правильно, но и тому, как относиться к человеку, который ошибся. Когда-нибудь мальчик сам допустит ошибку. Каких слов он будет ждать от своих близких? Останется ли у него желание сразу рассказать им о случившемся?</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давиду и Рахели ещё предстоит вместе принимать немало решений, в том числе связанных с воспитанием сына. Возможно, им придётся столкнуться с денежными трудностями или позаботиться о здоровье родителей. Как они смогут договориться о таких вещах, если уже сейчас каждый готовится защищаться от другого?</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Что они могут изменить уже сегодня? Я бы не стал советовать супругам забыть обо всём произошедшем и делать вид, будто ничего не случилось. Можно начать с того, за что каждый отвечает сам. Давиду не обязательно ждать, пока жена подойдёт к нему. А Рахель вправе сказать, чем он её обидел.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Позднее Давид вошёл на кухню. Рахель убирала посуду.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Обидно, что мы не услышали, как он играл, — сказал муж.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Мне тоже. Я весь вечер об этом думаю.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Он немного помолчал.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Зря я при нём так с тобой разговаривал. Прости меня.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Рахель не сразу ответила.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Мне и так перед ним было стыдно. А ты ещё при нём сказал, чтобы я тебя слушала. Давид, я иногда даже боюсь при тебе ошибиться. Ты потом долго об этом помнишь.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давид уже хотел снова сказать про время концерта. Но посмотрел на жену и промолчал. Он впервые услышал от неё такие слова. До сих пор ему казалось, что она просто обижается на замечания.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Рахель продолжила:</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— И я ведь могла тебя тогда послушать. Надо было проверить сообщение ещё дома.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">В «Гилхот Тшува» (2:9) Рамбам учит, что даже когда обида нанесена одними словами, человеку надлежит постараться примириться с тем, кого он обидел, и просить прощения. Давид пришёл на кухню просить прощения за то, как разговаривал с женой. И, когда он её выслушал, ей тоже стало легче сказать о своей ошибке.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">В чём, собственно, уступил Давид? Ему пришлось справиться с желанием вновь доказать жене свою правоту. От истины он не отказался. Просто теперь ему было важнее выслушать Рахель. Мне кажется, в этом проявляется сила человека, который учится владеть собой ради шлом-байт.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">При этом Рахели не пришлось скрывать свою обиду ради того, чтобы помириться с мужем. Она сказала о ней открыто. Мне хочется, чтобы, рассуждая об уступчивости, мы не забывали об этом. Если супругу из страха приходится молчать и постоянно терпеть унижение, тишину в доме нельзя принимать за шлом-байт. При угрозах, насилии или принуждении необходимо прежде всего позаботиться о безопасности пострадавшего и детей и обратиться за компетентной помощью. Ответственность за насилие лежит на том, кто его совершает.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давид и Рахель смогли выслушать друг друга. Теперь им было легче спокойно поговорить и о причине опоздания. Они решили заносить важные семейные события в общий календарь и заранее проверять время. С этого можно начать в пространстве «Наша жизнь». Только одна запись в календаре не избавит их от разногласий. И хорошо, если в следующий раз они сумеют поговорить о случившемся прежде, чем снова причинят друг другу боль.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Рамбам в «Гилхот Деот» (1:7) объясняет, что добрые качества закрепляются в человеке через повторение соответствующих поступков. О том, изменилось ли что-нибудь в тот вечер, Рахель узнает не сразу. Когда произойдёт очередная неприятность, она услышит, как муж с ней заговорит. Если с течением времени ей вновь захочется обращаться к нему за советом, это будет одним из плодов его работы над собой. Так перемены в пространстве «Я» постепенно отражаются на всей жизни семьи.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Оставался ещё разговор с сыном. На следующий день Давид увидел его у фортепиано.</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Мы обещали прийти и опоздали. Прости нас. Сыграешь мне то, что играл вчера?</p>
-<p class="article-dialogue" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— А мама тоже послушает?</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Давид позвал Рахель. Мальчик подождал, пока она сядет рядом с отцом, поправил ноты и начал играть. В одном месте он сбился и посмотрел на родителей. Давид улыбнулся ему. Когда пьеса закончилась, сын сам предложил сыграть ещё раз. Давид с Рахелью остались сидеть у фортепиано.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Пройдут годы, и, возможно, сын уже не вспомнит пьесу, которую играл на школьном концерте. Мне бы хотелось, чтобы он сохранил другое воспоминание о своём доме: родители могли ошибаться, могли не соглашаться друг с другом, но умели просить прощения.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Ведь и нам когда-то хотелось создать семью, чтобы было с кем разделить радость и к кому обратиться в трудную минуту. Хорошо бы помнить об этом и тогда, когда родной человек в чём-то неправ.</p>
-<p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Пусть Всевышний поможет нам говорить правду с добротой и дорожить миром в наших домах.</p>
-<p class="note" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Примечание: семейная история и диалоги — художественный пример.</p>
+<p class="author">Осипов Ариэль-Эльханан</p>
+<p>Когда Давид и Рахель подошли к школьному залу, сын уже сидел в коридоре со своим учителем. Увидев родителей, он улыбнулся, потом вдруг посерьёзнел.</p>
+<p class="article-dialogue" style="text-align:left!important">— А вы слышали, как я играл?</p>
+<p>Давид не знал, что ответить. Несколько недель мальчик разучивал пьесу на фортепиано и каждый вечер просил родителей послушать его. Они обещали прийти на выступление.</p>
+<p class="article-dialogue" style="text-align:left!important">— Мы немного опоздали, — сказала Рахель.</p>
+<p>Давид достал телефон.</p>
+<p class="article-dialogue">— Я же говорил тебе, что концерт начинается в шесть. Вот сообщение учителя.</p>
+<p>Рахель посмотрела на экран. Ещё дома она уверяла мужа, что начало в половине седьмого. Теперь всё стало ясно. Ей и самой было тяжело оттого, что они опоздали, а тут ещё сын стоял рядом и слушал их разговор.</p>
+<p class="article-dialogue" style="text-align:left!important">— Ну что теперь? Я ошиблась. Ты доволен?</p>
+<p class="article-dialogue">— Дело не в том, доволен я или нет. Просто в следующий раз слушай, что тебе говорят.</p>
+<p>По дороге домой Давид вспомнил, как ещё вчера сын попросил его непременно прийти к началу концерта. Ему было жаль, что они пропустили выступление. Ведь этого можно было избежать. И от этой мысли он сердился на жену ещё сильнее.</p>
+<p>Рахель несколько раз обернулась к сыну. Она хотела спросить, как он сыграл, но почему-то не решалась. Ей и самой хотелось вернуться на час назад, снова оказаться дома и просто проверить время. Когда они подъехали к дому, она заметила, что сын так и не рассказал им о своём выступлении.</p>
+<p>Время начала концерта указано в сообщении учителя. Здесь спорить не о чем. Но если спросить Давида и Рахель, почему каждый из них вернулся домой с обидой, мы, скорее всего, услышим две разные истории.</p>
+<p>Бывает, на работе человек спокойно говорит коллеге: «Да, ты прав, я не заметил». А дома ему трудно произнести те же слова. Для него многое значит мнение близких. Давиду хотелось, чтобы жена доверяла его словам. Рахели было важно чувствовать, что муж считается с ней. И порой за самым обыкновенным замечанием мы слышим то, чего боимся: близкий человек стал хуже о нас думать.</p>
+<p>Давид и прежде замечал, что жена не всегда прислушивается к его мнению. А Рахель помнила случаи, когда муж напоминал ей о чём-то, что произошло неделю назад и, казалось, уже было забыто. Она не говорила ему, как её это задевает. В школьном коридоре к сегодняшней обиде прибавились и прежние.</p>
+<p>Рахель ведь уже сказала мужу, что ошиблась. Чего же он ещё ждал от неё? Возможно, других слов: «Ты был прав, мне следовало тебя послушать». Услышав это, Давид, вероятно, почувствовал бы, что с его мнением считаются. О концерте уже почти не говорили.</p>
+<p>Давиду стоило бы подумать, почему ему было так важно услышать именно эти слова. С подобных вопросов к самому себе начинается путь в пространстве «Я» моей концепции «Четыре пространства шлом-байт». Исправление мидот (качеств характера) помогает человеку замечать свои недостатки даже тогда, когда другой действительно оказался неправ.</p>
+<p>В «Гилхот Деот» (2:3) Рамбам особенно строго предостерегает человека от гордыни и гнева. Эти слова легко принять за чтением книги. Гораздо труднее вспомнить о них, когда мне кажется, что в обстоятельствах моей жизни гнев вполне оправдан.</p>
+<p>Может быть, Давиду следовало раньше рассказать жене, что его беспокоит. Они могли бы поговорить об этом дома, когда никто никуда не спешил. Если же человек долго молчит о том, что ему неприятно, случается, что он высказывает всё разом при первом удобном случае. А супруг даже не понимает, отчего вдруг столько раздражения.</p>
+<p>«Ты доволен?» — спросила Рахель. Думаю, вряд ли она сама хотела задеть мужа. Ей было стыдно перед сыном, но вместо того, чтобы сказать об этом, она ответила сердито. И над этим ей тоже стоит задуматься. Можно было признать, что Давид предупреждал её, и отдельно сказать ему, что ей неприятно выслушивать упрёки при ребёнке.</p>
+<p>Есть ещё то, чего Давид в тот вечер не заметил. Что переживала Рахель, глядя на сына? Если я знаю, в чём ошибся близкий, это ещё не значит, что я знаю, что он чувствует. Так я понимаю одну из сторон пространства «Ты» — умение видеть рядом с собой другого человека и беречь его достоинство.</p>
+<p>В Торе сказано: «Не причиняйте друг другу обиды» (Ваикра 25:17; смысловой перевод). Мудрецы в трактате Бава Меция (58б) объясняют, что здесь речь идёт об онаат дварим — причинении боли словами. В «Шульхан арух» (Хошен мишпат 228:1, 3) рав Йосеф Каро приводит этот запрет и особо предостерегает мужа от слов, причиняющих боль жене.</p>
+<p>Знакомого человека мы иногда боимся поправить при посторонних. Даже если его ошибка очевидна, ждём, когда останемся с ним наедине. Мне бы хотелось, чтобы такое же внимание друг к другу супруги сохраняли и спустя много лет совместной жизни, когда давно знают привычки и слабости друг друга.</p>
+<p>Когда Давид сказал жене: «В следующий раз слушай, что тебе говорят», она услышала при сыне слова, с которыми обычно взрослые обращаются к детям. Оставшись вдвоём, супруги могли бы обсудить опоздание совсем иначе.</p>
+<p>Рав Элиэзер Папо в книге «Пеле Йоэц», в разделе «Любовь между мужем и женой» (4:2), наставляет мужа, которому трудно с характером жены, сохранять самообладание, не унижать её и обращаться к ней с замечанием мягко. Для меня особенно важно, что уважение к жене здесь не ставится в зависимость от того, согласен ли с ней муж.</p>
+<p>О времени концерта поговорить было нужно. Только зачем именно там, перед сыном?</p>
+<p>После возвращения домой Давид спросил сына, почему тот такой тихий. Мальчик пожал плечами:</p>
+<p class="article-dialogue" style="text-align:left!important">— Я думал, вы придёте раньше.</p>
+<p>Рахель ушла на кухню. Давиду хотелось поговорить с ней, но он не пошёл следом. Почему он должен первым мириться? Ведь ошибся не он.</p>
+<p>Раньше, если что-нибудь случалось, они могли обсудить это за чашкой чая. А теперь даже о том, что волновало их обоих, было трудно заговорить. В моей книге пространство их отношений называется «Мы». В нём особенно важно доверие: могу ли я признаться близкому в своей ошибке и рассказать ему о том, что меня огорчает?</p>
+<p>Если через несколько дней Рахель опять в чём-нибудь ошибётся, она, возможно, начнёт оправдываться ещё прежде, чем муж успеет что-либо сказать. Ведь ей памятен тот разговор в школе. Давид решит, что она опять не хочет признавать своей ошибки. Ему и в голову может не прийти, что её пугает предстоящий разговор.</p>
+<p>Давиду будет всё труднее сохранять терпение, а Рахель станет реже говорить с ним откровенно. Не справившись с собственным раздражением («Я»), Давид причинил боль жене («Ты»), и, если подобное обращение станет привычным, пострадает доверие между супругами («Мы»).</p>
+<p>С годами супруги могут привыкнуть к подобному обращению настолько, что, даже не ссорясь, начинают избегать некоторых тем.</p>
+<p>Давид хотел, чтобы жена уважала его. Это естественное желание. Но вспомнил ли он, думая о собственном каводе (уважении), что его жена нуждается в уважении не меньше?</p>
+<p>Пророк Зхарья говорит: «Любите истину и мир» (Зхарья 8:19; перевод заключительных слов стиха с иврита). В этих словах мне дорого то, что истина и мир стоят рядом.</p>
+<p>Давиду вовсе не нужно было соглашаться с тем, что концерт начался в половине седьмого. Он мог говорить правду, не унижая жену. Перед Всевышним ему предстоит отвечать и за то, как он поступил с близким человеком, даже если его слова о времени концерта были верны. Если же разногласия супругов касаются исполнения заповедей, им следует обратиться за разъяснением к раввину: ради согласия нельзя отказываться от требований Торы.</p>
+<p>В том разговоре пострадали не только отношения Давида и Рахели. Рядом с ними стоял сын. Ему хотелось рассказать родителям, как он сыграл. А пришлось слушать, по чьей вине они опоздали. Так разногласие между супругами затронуло и четвёртое пространство шлом-байт — «Наша жизнь». К нему относятся общий дом, дети, обязанности супругов, духовная жизнь семьи и её будущее.</p>
+<p>Дети учатся у нас не только тому, как следует поступать правильно, но и тому, как относиться к человеку, который ошибся. Когда-нибудь мальчик сам допустит ошибку. Каких слов он будет ждать от своих близких? Останется ли у него желание сразу рассказать им о случившемся?</p>
+<p>Давиду и Рахели ещё предстоит вместе принимать немало решений, в том числе связанных с воспитанием сына. Возможно, им придётся столкнуться с денежными трудностями или позаботиться о здоровье родителей. Как они смогут договориться о таких вещах, если уже сейчас каждый готовится защищаться от другого?</p>
+<p>Что они могут изменить уже сегодня? Я бы не стал советовать супругам забыть обо всём произошедшем и делать вид, будто ничего не случилось. Можно начать с того, за что каждый отвечает сам. Давиду не обязательно ждать, пока жена подойдёт к нему. А Рахель вправе сказать, чем он её обидел.</p>
+<p>Позднее Давид вошёл на кухню. Рахель убирала посуду.</p>
+<p class="article-dialogue" style="text-align:left!important">— Обидно, что мы не услышали, как он играл, — сказал муж.</p>
+<p class="article-dialogue" style="text-align:left!important">— Мне тоже. Я весь вечер об этом думаю.</p>
+<p>Он немного помолчал.</p>
+<p class="article-dialogue" style="text-align:left!important">— Зря я при нём так с тобой разговаривал. Прости меня.</p>
+<p>Рахель не сразу ответила.</p>
+<p class="article-dialogue">— Мне и так перед ним было стыдно. А ты ещё при нём сказал, чтобы я тебя слушала. Давид, я иногда даже боюсь при тебе ошибиться. Ты потом долго об этом помнишь.</p>
+<p>Давид уже хотел снова сказать про время концерта. Но посмотрел на жену и промолчал. Он впервые услышал от неё такие слова. До сих пор ему казалось, что она просто обижается на замечания.</p>
+<p>Рахель продолжила:</p>
+<p class="article-dialogue">— И я ведь могла тебя тогда послушать. Надо было проверить сообщение ещё дома.</p>
+<p>В «Гилхот Тшува» (2:9) Рамбам учит, что даже когда обида нанесена одними словами, человеку надлежит постараться примириться с тем, кого он обидел, и просить прощения. Давид пришёл на кухню просить прощения за то, как разговаривал с женой. И, когда он её выслушал, ей тоже стало легче сказать о своей ошибке.</p>
+<p>В чём, собственно, уступил Давид? Ему пришлось справиться с желанием вновь доказать жене свою правоту. От истины он не отказался. Просто теперь ему было важнее выслушать Рахель. Мне кажется, в этом проявляется сила человека, который учится владеть собой ради шлом-байт.</p>
+<p>При этом Рахели не пришлось скрывать свою обиду ради того, чтобы помириться с мужем. Она сказала о ней открыто. Мне хочется, чтобы, рассуждая об уступчивости, мы не забывали об этом. Если супругу из страха приходится молчать и постоянно терпеть унижение, тишину в доме нельзя принимать за шлом-байт. При угрозах, насилии или принуждении необходимо прежде всего позаботиться о безопасности пострадавшего и детей и обратиться за компетентной помощью. Ответственность за насилие лежит на том, кто его совершает.</p>
+<p>Давид и Рахель смогли выслушать друг друга. Теперь им было легче спокойно поговорить и о причине опоздания. Они решили заносить важные семейные события в общий календарь и заранее проверять время. С этого можно начать в пространстве «Наша жизнь». Только одна запись в календаре не избавит их от разногласий. И хорошо, если в следующий раз они сумеют поговорить о случившемся прежде, чем снова причинят друг другу боль.</p>
+<p>Рамбам в «Гилхот Деот» (1:7) объясняет, что добрые качества закрепляются в человеке через повторение соответствующих поступков. О том, изменилось ли что-нибудь в тот вечер, Рахель узнает не сразу. Когда произойдёт очередная неприятность, она услышит, как муж с ней заговорит. Если с течением времени ей вновь захочется обращаться к нему за советом, это будет одним из плодов его работы над собой. Так перемены в пространстве «Я» постепенно отражаются на всей жизни семьи.</p>
+<p>Оставался ещё разговор с сыном. На следующий день Давид увидел его у фортепиано.</p>
+<p class="article-dialogue">— Мы обещали прийти и опоздали. Прости нас. Сыграешь мне то, что играл вчера?</p>
+<p class="article-dialogue" style="text-align:left!important">— А мама тоже послушает?</p>
+<p>Давид позвал Рахель. Мальчик подождал, пока она сядет рядом с отцом, поправил ноты и начал играть. В одном месте он сбился и посмотрел на родителей. Давид улыбнулся ему. Когда пьеса закончилась, сын сам предложил сыграть ещё раз. Давид с Рахелью остались сидеть у фортепиано.</p>
+<p>Пройдут годы, и, возможно, сын уже не вспомнит пьесу, которую играл на школьном концерте. Мне бы хотелось, чтобы он сохранил другое воспоминание о своём доме: родители могли ошибаться, могли не соглашаться друг с другом, но умели просить прощения.</p>
+<p>Ведь и нам когда-то хотелось создать семью, чтобы было с кем разделить радость и к кому обратиться в трудную минуту. Хорошо бы помнить об этом и тогда, когда родной человек в чём-то неправ.</p>
+<p>Пусть Всевышний поможет нам говорить правду с добротой и дорожить миром в наших домах.</p>
+<p class="note">Примечание: семейная история и диалоги — художественный пример.</p>
 </article>
 <a class="article-return" href="publications-shlom-bayt.html">← Вернуться к публикациям «Шлом-байт»</a>
 </div>
@@ -202,109 +154,5 @@ article.article-paper { --article-paragraph-align: left; }
 <div class="copyright"><p>© 2026 Ариэль-Эльханан Осипов</p><p>Все права защищены.</p></div>
 <nav aria-label="Нижнее меню"><a href="privacy.html">Конфиденциальность</a><a href="./">Об авторе</a><a href="books.html">Книги</a><a href="video.html">Видео</a><a href="publications.html" aria-current="page">Публикации</a><a href="reviews.html">Отзывы</a><a href="contact.html">Контакты</a></nav>
 </div></footer>
-<script id="article-soft-justify">
-(() => {
-  'use strict';
-  // Limit additional space to a small fraction of the existing font size.
-  // Never stretch the last line of a paragraph or insert line breaks.
-  const article = document.querySelector('article.article-paper');
-  if (!article || !window.matchMedia || !document.createRange) return;
-  const mobile = window.matchMedia('screen and (max-width: 759px)');
-  const entries = Array.from(article.querySelectorAll('p:not(.author):not(.note):not(.article-source)'))
-    .filter(p => p.childNodes.length === 1 && p.firstChild.nodeType === 3)
-    .map(p => ({ p, text: p.textContent }));
-  const restore = () => {
-    for (const { p, text } of entries) {
-      if (p.querySelector('.article-soft-space')) p.textContent = text;
-    }
-  };
-  function measure({ p, text }) {
-    const node = p.firstChild;
-    const range = document.createRange();
-    const lines = [];
-    let previous = null;
-    // Use the browser's real line breaks, including automatic Russian hyphenation.
-    function getLine(rect) {
-      let line = lines.find(l => Math.abs(l.top - rect.top) < 1);
-      if (!line) {
-        line = { top: rect.top, right: rect.right, spaces: [] };
-        lines.push(line);
-      }
-      line.right = Math.max(line.right, rect.right);
-      return line;
-    }
-    for (const match of text.matchAll(/\S+/gu)) {
-      range.setStart(node, match.index);
-      range.setEnd(node, match.index + match[0].length);
-      const rects = Array.from(range.getClientRects()).filter(r => r.width > 0 && r.height > 0);
-      if (!rects.length) continue;
-      const first = getLine(rects[0]);
-      const last = rects.reduce((line, rect) => getLine(rect), first);
-      if (previous && previous.line === first && match.index - previous.end === 1 &&
-          text[previous.end] === ' ') first.spaces.push(previous.end);
-      previous = { line: last, end: match.index + match[0].length };
-    }
-    lines.sort((a, b) => a.top - b.top);
-    const box = p.getBoundingClientRect();
-    const style = getComputedStyle(p);
-    const right = box.right - (parseFloat(style.paddingRight) || 0) - (parseFloat(style.borderRightWidth) || 0);
-    const cap = parseFloat(style.fontSize) * 0.22;
-    const spaces = [];
-    for (const line of lines.slice(0, -1)) {
-      if (line.spaces.length < 2) continue;
-      // Leave a small rounding/hyphenation allowance; limit every word gap.
-      const extra = Math.min(cap, Math.max(0, (right - line.right - 2) / line.spaces.length));
-      if (extra < 0.15) continue;
-      const amount = Math.floor(extra * 100) / 100;
-      for (const index of line.spaces) spaces.push({ index, amount });
-    }
-    return { p, text, spaces: spaces.sort((a, b) => a.index - b.index), height: box.height };
-  }
-  function apply(plan) {
-    if (!plan.spaces.length) return;
-    const fragment = document.createDocumentFragment();
-    let offset = 0;
-    for (const { index, amount } of plan.spaces) {
-      fragment.append(document.createTextNode(plan.text.slice(offset, index)));
-      const span = document.createElement('span');
-      span.className = 'article-soft-space';
-      span.style.setProperty('word-spacing', amount + 'px', 'important');
-      span.textContent = ' ';
-      fragment.append(span);
-      offset = index + 1;
-    }
-    fragment.append(document.createTextNode(plan.text.slice(offset)));
-    plan.p.replaceChildren(fragment);
-  }
-  let timer = 0;
-  function fit() {
-    restore();
-    if (!mobile.matches) return;
-    try {
-      // Read all line measurements before writing new styles.
-      const plans = entries.map(measure);
-      plans.forEach(apply);
-      for (const plan of plans) {
-        // If a browser changes the number of lines, fall back to ordinary spacing.
-        if (plan.spaces.length && Math.abs(plan.p.getBoundingClientRect().height - plan.height) > 1)
-          plan.p.textContent = plan.text;
-      }
-    } catch (error) {
-      // In an older/reader browser, keep the readable original text.
-      restore();
-    }
-  }
-  function schedule() {
-    clearTimeout(timer);
-    timer = setTimeout(fit, 120);
-  }
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
-  else fit();
-  window.addEventListener('resize', schedule, { passive: true });
-  window.addEventListener('orientationchange', schedule, { passive: true });
-  window.addEventListener('beforeprint', restore);
-  window.addEventListener('afterprint', schedule);
-})();
-</script>
 </body>
 </html>
