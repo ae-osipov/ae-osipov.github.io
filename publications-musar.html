@@ -49,6 +49,10 @@
 .library-article-card p{color:#51606c;font-size:15px;line-height:1.6}
 .library-article-meta{font-size:13px;color:#685936;margin-bottom:9px}
 @media(max-width:760px){.library-shell{padding:19px 0 40px}.library-breadcrumb{margin-bottom:13px;font-size:14px}.library-intro-copy{padding:23px 19px 26px}.library-intro h1{font-size:clamp(33px,8vw,42px)}.library-intro p{font-size:16px}.library-articles{margin-top:20px;padding:23px 18px}.library-articles h2{font-size:28px}.library-article-card h3{font-size:24px}}
+.musar-grid>div{min-height:220px!important;padding:10px!important;gap:8px;overflow-wrap:break-word!important}
+.musar-grid h3{font-size:clamp(14px,2.5vw,17px)!important;line-height:1.35!important;margin:0!important;overflow-wrap:break-word!important}
+.musar-grid p{font-size:clamp(12px,2.2vw,15px)!important;line-height:1.45!important;margin:0!important}
+.musar-grid a{font-size:clamp(12px,2vw,14px);line-height:1.4}
 </style>
 </head>
 <body class="page-library">
@@ -72,7 +76,7 @@
     <section class="library-articles" aria-labelledby="articles-title">
       <h2 id="articles-title">Статьи</h2>
       <!-- Список отдельных страниц статей добавляется здесь после согласования текстов. -->
-     <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.5vw,12px);">
+     <div class="musar-grid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
 <div style="min-height:250px;background:#fbf8eb;border:1px solid #d5c9ab;border-radius:12px;padding:10px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;text-align:center;hyphens:auto;overflow-wrap:anywhere;">
 <h3 style="font-size:17px;line-height:1.35;hyphens:auto;overflow-wrap:anywhere;">Почему мы осуждаем других</h3>
 <p>О справедливом суждении и работе над собственными мидот.</p>
