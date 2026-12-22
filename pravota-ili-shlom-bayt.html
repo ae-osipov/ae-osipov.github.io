@@ -109,6 +109,16 @@ article.article-paper { --article-paragraph-align: left; }
   }
 }
 </style>
+
+<style>
+@media screen and (max-width:759px) {
+  article.article-paper p .article-soft-space {
+    display:inline !important;
+    white-space:normal !important;
+    letter-spacing:normal !important;
+  }
+}
+</style>
 </head>
 <body class="page-article">
 <a class="skip" href="#main">К содержанию</a>
@@ -184,12 +194,6 @@ article.article-paper { --article-paragraph-align: left; }
 <p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Ведь и нам когда-то хотелось создать семью, чтобы было с кем разделить радость и к кому обратиться в трудную минуту. Хорошо бы помнить об этом и тогда, когда родной человек в чём-то неправ.</p>
 <p style="text-align:var(--article-paragraph-align,left)!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Пусть Всевышний поможет нам говорить правду с добротой и дорожить миром в наших домах.</p>
 <p class="note" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">Примечание: семейная история и диалоги — художественный пример.</p>
-<h2>Первоисточники</h2>
-<p class="article-source" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Танах: Ваикра 25:17; Зхарья 8:19.</p>
-<p class="article-source" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Вавилонский Талмуд: Бава Меция 58б–59а.</p>
-<p class="article-source" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Рамбам, «Мишне Тора»: Гилхот Деот 1:7, 2:3; Гилхот Тшува 2:9.</p>
-<p class="article-source" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Рав Йосеф Каро, «Шульхан арух»: Хошен мишпат 228:1, 3.</p>
-<p class="article-source" style="text-align:left!important;text-align-last:left!important;word-spacing:normal!important;letter-spacing:normal!important;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto!important">— Рав Элиэзер Папо, «Пеле Йоэц»: раздел «Любовь между мужем и женой» (4:2).</p>
 </article>
 <a class="article-return" href="publications-shlom-bayt.html">← Вернуться к публикациям «Шлом-байт»</a>
 </div>
@@ -198,5 +202,109 @@ article.article-paper { --article-paragraph-align: left; }
 <div class="copyright"><p>© 2026 Ариэль-Эльханан Осипов</p><p>Все права защищены.</p></div>
 <nav aria-label="Нижнее меню"><a href="privacy.html">Конфиденциальность</a><a href="./">Об авторе</a><a href="books.html">Книги</a><a href="video.html">Видео</a><a href="publications.html" aria-current="page">Публикации</a><a href="reviews.html">Отзывы</a><a href="contact.html">Контакты</a></nav>
 </div></footer>
+<script id="article-soft-justify">
+(() => {
+  'use strict';
+  // Limit additional space to a small fraction of the existing font size.
+  // Never stretch the last line of a paragraph or insert line breaks.
+  const article = document.querySelector('article.article-paper');
+  if (!article || !window.matchMedia || !document.createRange) return;
+  const mobile = window.matchMedia('screen and (max-width: 759px)');
+  const entries = Array.from(article.querySelectorAll('p:not(.author):not(.note):not(.article-source)'))
+    .filter(p => p.childNodes.length === 1 && p.firstChild.nodeType === 3)
+    .map(p => ({ p, text: p.textContent }));
+  const restore = () => {
+    for (const { p, text } of entries) {
+      if (p.querySelector('.article-soft-space')) p.textContent = text;
+    }
+  };
+  function measure({ p, text }) {
+    const node = p.firstChild;
+    const range = document.createRange();
+    const lines = [];
+    let previous = null;
+    // Use the browser's real line breaks, including automatic Russian hyphenation.
+    function getLine(rect) {
+      let line = lines.find(l => Math.abs(l.top - rect.top) < 1);
+      if (!line) {
+        line = { top: rect.top, right: rect.right, spaces: [] };
+        lines.push(line);
+      }
+      line.right = Math.max(line.right, rect.right);
+      return line;
+    }
+    for (const match of text.matchAll(/\S+/gu)) {
+      range.setStart(node, match.index);
+      range.setEnd(node, match.index + match[0].length);
+      const rects = Array.from(range.getClientRects()).filter(r => r.width > 0 && r.height > 0);
+      if (!rects.length) continue;
+      const first = getLine(rects[0]);
+      const last = rects.reduce((line, rect) => getLine(rect), first);
+      if (previous && previous.line === first && match.index - previous.end === 1 &&
+          text[previous.end] === ' ') first.spaces.push(previous.end);
+      previous = { line: last, end: match.index + match[0].length };
+    }
+    lines.sort((a, b) => a.top - b.top);
+    const box = p.getBoundingClientRect();
+    const style = getComputedStyle(p);
+    const right = box.right - (parseFloat(style.paddingRight) || 0) - (parseFloat(style.borderRightWidth) || 0);
+    const cap = parseFloat(style.fontSize) * 0.22;
+    const spaces = [];
+    for (const line of lines.slice(0, -1)) {
+      if (line.spaces.length < 2) continue;
+      // Leave a small rounding/hyphenation allowance; limit every word gap.
+      const extra = Math.min(cap, Math.max(0, (right - line.right - 2) / line.spaces.length));
+      if (extra < 0.15) continue;
+      const amount = Math.floor(extra * 100) / 100;
+      for (const index of line.spaces) spaces.push({ index, amount });
+    }
+    return { p, text, spaces: spaces.sort((a, b) => a.index - b.index), height: box.height };
+  }
+  function apply(plan) {
+    if (!plan.spaces.length) return;
+    const fragment = document.createDocumentFragment();
+    let offset = 0;
+    for (const { index, amount } of plan.spaces) {
+      fragment.append(document.createTextNode(plan.text.slice(offset, index)));
+      const span = document.createElement('span');
+      span.className = 'article-soft-space';
+      span.style.setProperty('word-spacing', amount + 'px', 'important');
+      span.textContent = ' ';
+      fragment.append(span);
+      offset = index + 1;
+    }
+    fragment.append(document.createTextNode(plan.text.slice(offset)));
+    plan.p.replaceChildren(fragment);
+  }
+  let timer = 0;
+  function fit() {
+    restore();
+    if (!mobile.matches) return;
+    try {
+      // Read all line measurements before writing new styles.
+      const plans = entries.map(measure);
+      plans.forEach(apply);
+      for (const plan of plans) {
+        // If a browser changes the number of lines, fall back to ordinary spacing.
+        if (plan.spaces.length && Math.abs(plan.p.getBoundingClientRect().height - plan.height) > 1)
+          plan.p.textContent = plan.text;
+      }
+    } catch (error) {
+      // In an older/reader browser, keep the readable original text.
+      restore();
+    }
+  }
+  function schedule() {
+    clearTimeout(timer);
+    timer = setTimeout(fit, 120);
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  else fit();
+  window.addEventListener('resize', schedule, { passive: true });
+  window.addEventListener('orientationchange', schedule, { passive: true });
+  window.addEventListener('beforeprint', restore);
+  window.addEventListener('afterprint', schedule);
+})();
+</script>
 </body>
 </html>
