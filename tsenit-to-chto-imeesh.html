@@ -76,4 +76,62 @@
 <p>Мы можем продолжать трудиться, строить планы и стремиться к лучшему. Но среди этих забот важно помнить о благах, которыми наделил нас Всевышний, и находить время для людей, которые сегодня рядом.</p>
 <p>Ведь нередко именно те дни, которые сейчас кажутся нам самыми обыкновенными, впоследствии становятся самыми дорогими воспоминаниями.</p>
 <p>Хорошо бы научиться ценить их уже сейчас.</p>
-<p class="author">Осипов Ариэль-Эльханан</p></article></body></html>
+<p class="author">Осипов Ариэль-Эльханан</p></article>
+<script>
+(function(){
+const paragraphs=document.querySelectorAll('article p:not(.author)');
+function adjust(){
+paragraphs.forEach(function(p){
+p.style.textAlign='justify';
+p.style.textAlignLast='left';
+p.style.hyphens='auto';
+p.style.textWrap='wrap';
+p.style.wordSpacing='normal';
+p.style.letterSpacing='normal';
+const width=p.clientWidth;
+if(!width)return;
+let best=0,score=Infinity;
+for(let i=-3;i<=3;i++){
+p.style.letterSpacing=(i*0.08)+'px';
+const walker=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);
+const lines=new Map();
+let node;
+while(node=walker.nextNode()){
+const re=/\S+/g;
+let m;
+while(m=re.exec(node.textContent)){
+const r=document.createRange();
+r.setStart(node,m.index);
+r.setEnd(node,m.index+m[0].length);
+for(const b of r.getClientRects()){
+const y=Math.round(b.top);
+if(!lines.has(y))lines.set(y,[]);
+lines.get(y).push(b);
+}
+}
+}
+let cost=0;
+const rows=Array.from(lines.entries()).sort((a,b)=>a[0]-b[0]);
+rows.slice(0,-1).forEach(function(row){
+const boxes=row[1].sort((a,b)=>a.left-b.left);
+for(let j=1;j<boxes.length;j++){
+const gap=Math.max(0,boxes[j].left-boxes[j-1].right);
+cost+=Math.pow(Math.max(0,gap-4),2);
+}
+});
+cost=cost/Math.max(1,rows.length)+Math.abs(i)*0.1;
+if(cost<score){score=cost;best=i;}
+}
+p.style.letterSpacing=(best*0.08)+'px';
+});
+}
+let timer;
+function refresh(){
+clearTimeout(timer);
+timer=setTimeout(adjust,150);
+}
+if(document.fonts){document.fonts.ready.then(refresh);}else{refresh();}
+window.addEventListener('resize',refresh);
+})();
+</script>
+</body></html>
