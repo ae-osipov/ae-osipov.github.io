@@ -53,7 +53,7 @@
   }
 
   article p:not(.author):not(.article-signature):not(.subtitle):not(.sub):not(.hebrew):not(.note) {
-    text-align: justify !important;
+    text-align: left !important;
     hyphens: auto;
     overflow-wrap: break-word;
     word-spacing: normal;
