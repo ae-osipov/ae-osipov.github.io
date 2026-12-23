@@ -92,7 +92,14 @@ body.page-article,
 }
 }
 </style>
-</head>
+<style>
+@media screen and (max-width: 600px) {
+  .page-article .article-paper p:not(.article-signature) {
+    text-align: left !important;
+    word-spacing: normal !important;
+  }
+}
+</style></head>
 <body class="page-article">
 <a class="skip" href="#main">К содержанию</a>
 <header class="site-header"><div class="container header-inner">
