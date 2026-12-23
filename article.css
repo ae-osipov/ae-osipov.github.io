@@ -98,10 +98,11 @@
 }
 @media screen and (max-width: 768px) {
   body article p:not(.author):not(.article-signature):not(.subtitle):not(.sub) {
-    text-align: left !important;
-    text-align-last: auto !important;
+    text-align: justify !important;
+    text-align-last: left !important;
     word-spacing: normal !important;
     letter-spacing: normal !important;
-    hyphens: none !important;
+    hyphens: auto !important;
+    text-wrap: wrap !important;
   }
 }
