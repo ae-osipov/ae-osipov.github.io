@@ -93,9 +93,13 @@ body.page-article,
 }
 </style>
 <style>
-.page-article .article-paper p:not(.article-signature) {
-  text-align: left !important;
-  word-spacing: normal !important;
+@media screen and (max-width: 768px) {
+  html body.page-article .article-paper p:not(.article-signature) {
+    text-align: left !important;
+    text-align-last: auto !important;
+    word-spacing: normal !important;
+    letter-spacing: normal !important;
+  }
 }
 </style>
 </head>
