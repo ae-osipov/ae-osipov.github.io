@@ -96,3 +96,12 @@
     font-size: 36px !important;
   }
 }
+@media screen and (max-width: 768px) {
+  body article p:not(.author):not(.article-signature):not(.subtitle):not(.sub) {
+    text-align: left !important;
+    text-align-last: auto !important;
+    word-spacing: normal !important;
+    letter-spacing: normal !important;
+    hyphens: none !important;
+  }
+}
