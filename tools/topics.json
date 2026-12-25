@@ -1,0 +1,1115 @@
+{
+  "initial": [
+    "ain-a-ra.html",
+    "alef-i-bet.html",
+    "books.html",
+    "chetyre-prostranstva-shlom-bayt.html",
+    "dom-v-kotorom-zhdali-mashiakha.html",
+    "dva-svetilnika.html",
+    "emuna-i-bitahon-verstka.html",
+    "gnev-obidy-unizhenie-v-seme.html",
+    "kak-nauchitsya-govorit-net.html",
+    "kak-perestat-sravnivat-sebya.html",
+    "kto-ya-esli-menya-nikto-ne-tsenit.html",
+    "love-or-emotional-dependence.html",
+    "my-zhdem-mashiakha.html",
+    "nikogda-ne-pozdno-vernutsya.html",
+    "odinochestvo-cheloveka-v-svete-tory.html",
+    "pochemu-my-osuzhdaem-drugih-verstka.html",
+    "pochemu-pravedniki-stradayut.html",
+    "pochitanie-roditeley.html",
+    "pravota-ili-shlom-bayt.html",
+    "roditeli-i-shlom-bayt.html",
+    "shlom-bayt-ponimanie.html",
+    "tayna-yamochki.html",
+    "teshuva-shlom-bayit.html",
+    "tsenit-to-chto-imeesh.html",
+    "tshuva-i-blizkie.html"
+  ],
+  "topics": [
+    {
+      "id": "shlom-bayt",
+      "label": "Шлом-байт",
+      "terms": [
+        "Шлом-байт",
+        "шлом байт",
+        "шломбайт",
+        "шалом байт",
+        "шалом-байт"
+      ],
+      "seed": [
+        "alef-i-bet.html",
+        "chetyre-prostranstva-shlom-bayt.html",
+        "roditeli-i-shlom-bayt.html",
+        "pravota-ili-shlom-bayt.html",
+        "shlom-bayt-ponimanie.html",
+        "teshuva-shlom-bayit.html",
+        "gnev-obidy-unizhenie-v-seme.html",
+        "love-or-emotional-dependence.html",
+        "tshuva-i-blizkie.html",
+        "dva-svetilnika.html",
+        "books.html"
+      ]
+    },
+    {
+      "id": "vzaimoponimanie-suprugov",
+      "label": "Взаимопонимание супругов",
+      "terms": [
+        "Взаимопонимание супругов"
+      ],
+      "seed": [
+        "chetyre-prostranstva-shlom-bayt.html",
+        "pravota-ili-shlom-bayt.html",
+        "shlom-bayt-ponimanie.html",
+        "dva-svetilnika.html"
+      ]
+    },
+    {
+      "id": "vmeshatelstvo-roditeley-v-semyu",
+      "label": "Вмешательство родителей в семью",
+      "terms": [
+        "Вмешательство родителей в семью"
+      ],
+      "seed": [
+        "roditeli-i-shlom-bayt.html"
+      ]
+    },
+    {
+      "id": "vybor-supruga-po-tore",
+      "label": "Выбор супруга по Торе",
+      "terms": [
+        "Выбор супруга по Торе"
+      ],
+      "seed": [
+        "alef-i-bet.html"
+      ]
+    },
+    {
+      "id": "gnev-v-seme",
+      "label": "Гнев в семье",
+      "terms": [
+        "Гнев в семье"
+      ],
+      "seed": [
+        "gnev-obidy-unizhenie-v-seme.html"
+      ]
+    },
+    {
+      "id": "doverie-v-seme",
+      "label": "Доверие в семье",
+      "terms": [
+        "Доверие в семье"
+      ],
+      "seed": [
+        "chetyre-prostranstva-shlom-bayt.html",
+        "love-or-emotional-dependence.html"
+      ]
+    },
+    {
+      "id": "duhovnoe-razvitie",
+      "label": "Духовное развитие",
+      "terms": [
+        "Духовное развитие"
+      ],
+      "seed": [
+        "teshuva-shlom-bayit.html",
+        "nikogda-ne-pozdno-vernutsya.html",
+        "tshuva-i-blizkie.html"
+      ]
+    },
+    {
+      "id": "evreyskaya-psihologiya",
+      "label": "Еврейская психология",
+      "terms": [
+        "Еврейская психология"
+      ],
+      "seed": [
+        "love-or-emotional-dependence.html",
+        "kto-ya-esli-menya-nikto-ne-tsenit.html",
+        "odinochestvo-cheloveka-v-svete-tory.html",
+        "kak-nauchitsya-govorit-net.html",
+        "kak-perestat-sravnivat-sebya.html"
+      ]
+    },
+    {
+      "id": "evreyskaya-semeynaya-psihologiya",
+      "label": "Еврейская семейная психология",
+      "terms": [
+        "Еврейская семейная психология"
+      ],
+      "seed": [
+        "chetyre-prostranstva-shlom-bayt.html",
+        "shlom-bayt-ponimanie.html",
+        "books.html"
+      ]
+    },
+    {
+      "id": "evreyskaya-semya",
+      "label": "Еврейская семья",
+      "terms": [
+        "Еврейская семья"
+      ],
+      "seed": [
+        "alef-i-bet.html",
+        "books.html"
+      ]
+    },
+    {
+      "id": "evreyskie-pritchi",
+      "label": "Еврейские притчи",
+      "terms": [
+        "Еврейские притчи",
+        "притча",
+        "притчи"
+      ],
+      "seed": [
+        "dom-v-kotorom-zhdali-mashiakha.html",
+        "dva-svetilnika.html"
+      ]
+    },
+    {
+      "id": "evreyskiy-brak",
+      "label": "Еврейский брак",
+      "terms": [
+        "Еврейский брак"
+      ],
+      "seed": [
+        "alef-i-bet.html",
+        "books.html"
+      ]
+    },
+    {
+      "id": "evreyskiy-dom",
+      "label": "Еврейский дом",
+      "terms": [
+        "Еврейский дом"
+      ],
+      "seed": [
+        "alef-i-bet.html"
+      ]
+    },
+    {
+      "id": "ispravlenie-midot",
+      "label": "Исправление мидот",
+      "terms": [
+        "Исправление мидот"
+      ],
+      "seed": [
+        "gnev-obidy-unizhenie-v-seme.html",
+        "pochemu-my-osuzhdaem-drugih-verstka.html",
+        "kto-ya-esli-menya-nikto-ne-tsenit.html",
+        "tshuva-i-blizkie.html"
+      ]
+    },
+    {
+      "id": "knigi-o-shlom-bayt",
+      "label": "Книги о шлом-байт",
+      "terms": [
+        "Книги о шлом-байт"
+      ],
+      "seed": [
+        "books.html"
+      ]
+    },
+    {
+      "id": "lichnye-granitsy",
+      "label": "Личные границы",
+      "terms": [
+        "Личные границы"
+      ],
+      "seed": [
+        "roditeli-i-shlom-bayt.html",
+        "kak-nauchitsya-govorit-net.html"
+      ]
+    },
+    {
+      "id": "lyubov-v-iudaizme",
+      "label": "Любовь в иудаизме",
+      "terms": [
+        "Любовь в иудаизме"
+      ],
+      "seed": [
+        "chetyre-prostranstva-shlom-bayt.html",
+        "love-or-emotional-dependence.html",
+        "books.html"
+      ]
+    },
+    {
+      "id": "midot",
+      "label": "Мидот",
+      "terms": [
+        "Мидот",
+        "мидот",
+        "миддот"
+      ],
+      "seed": [
+        "alef-i-bet.html"
+      ]
+    },
+    {
+      "id": "mir-v-seme",
+      "label": "Мир в семье",
+      "terms": [
+        "Мир в семье"
+      ],
+      "seed": [
+        "roditeli-i-shlom-bayt.html",
+        "pravota-ili-shlom-bayt.html",
+        "dva-svetilnika.html"
+      ]
+    },
+    {
+      "id": "obidy-v-seme",
+      "label": "Обиды в семье",
+      "terms": [
+        "Обиды в семье"
+      ],
+      "seed": [
+        "gnev-obidy-unizhenie-v-seme.html"
+      ]
+    },
+    {
+      "id": "obschenie-suprugov",
+      "label": "Общение супругов",
+      "terms": [
+        "Общение супругов"
+      ],
+      "seed": [
+        "pravota-ili-shlom-bayt.html",
+        "shlom-bayt-ponimanie.html"
+      ]
+    },
+    {
+      "id": "otnosheniya-s-blizkimi",
+      "label": "Отношения с близкими",
+      "terms": [
+        "Отношения с близкими"
+      ],
+      "seed": [
+        "tshuva-i-blizkie.html",
+        "pochitanie-roditeley.html"
+      ]
+    },
+    {
+      "id": "pochitanie-roditeley",
+      "label": "Почитание родителей",
+      "terms": [
+        "Почитание родителей"
+      ],
+      "seed": [
+        "roditeli-i-shlom-bayt.html",
+        "tshuva-i-blizkie.html",
+        "pochitanie-roditeley.html"
+      ]
+    },
+    {
+      "id": "prinyatie-supruga",
+      "label": "Принятие супруга",
+      "terms": [
+        "Принятие супруга"
+      ],
+      "seed": [
+        "shlom-bayt-ponimanie.html",
+        "dva-svetilnika.html"
+      ]
+    },
+    {
+      "id": "psihologiya-otnosheniy",
+      "label": "Психология отношений",
+      "terms": [
+        "Психология отношений"
+      ],
+      "seed": [
+        "love-or-emotional-dependence.html",
+        "odinochestvo-cheloveka-v-svete-tory.html"
+      ]
+    },
+    {
+      "id": "rabota-nad-soboy",
+      "label": "Работа над собой",
+      "terms": [
+        "Работа над собой"
+      ],
+      "seed": [
+        "pravota-ili-shlom-bayt.html",
+        "pochemu-my-osuzhdaem-drugih-verstka.html",
+        "my-zhdem-mashiakha.html"
+      ]
+    },
+    {
+      "id": "religioznye-raznoglasiya-v-seme",
+      "label": "Религиозные разногласия в семье",
+      "terms": [
+        "Религиозные разногласия в семье"
+      ],
+      "seed": [
+        "teshuva-shlom-bayit.html"
+      ]
+    },
+    {
+      "id": "samoobladanie",
+      "label": "Самообладание",
+      "terms": [
+        "Самообладание"
+      ],
+      "seed": [
+        "gnev-obidy-unizhenie-v-seme.html"
+      ]
+    },
+    {
+      "id": "samootsenka",
+      "label": "Самооценка",
+      "terms": [
+        "Самооценка"
+      ],
+      "seed": [
+        "love-or-emotional-dependence.html",
+        "kto-ya-esli-menya-nikto-ne-tsenit.html",
+        "kak-perestat-sravnivat-sebya.html"
+      ]
+    },
+    {
+      "id": "semeynaya-garmoniya",
+      "label": "Семейная гармония",
+      "terms": [
+        "Семейная гармония"
+      ],
+      "seed": [
+        "chetyre-prostranstva-shlom-bayt.html"
+      ]
+    },
+    {
+      "id": "semeynye-konflikty",
+      "label": "Семейные конфликты",
+      "terms": [
+        "Семейные конфликты"
+      ],
+      "seed": [
+        "roditeli-i-shlom-bayt.html",
+        "pravota-ili-shlom-bayt.html",
+        "gnev-obidy-unizhenie-v-seme.html"
+      ]
+    },
+    {
+      "id": "semeynye-otnosheniya",
+      "label": "Семейные отношения",
+      "terms": [
+        "Семейные отношения"
+      ],
+      "seed": [
+        "chetyre-prostranstva-shlom-bayt.html",
+        "shlom-bayt-ponimanie.html",
+        "books.html"
+      ]
+    },
+    {
+      "id": "semeynye-tsennosti",
+      "label": "Семейные ценности",
+      "terms": [
+        "Семейные ценности"
+      ],
+      "seed": [
+        "alef-i-bet.html",
+        "pochitanie-roditeley.html"
+      ]
+    },
+    {
+      "id": "sozdanie-semi",
+      "label": "Создание семьи",
+      "terms": [
+        "Создание семьи"
+      ],
+      "seed": [
+        "alef-i-bet.html"
+      ]
+    },
+    {
+      "id": "sohranenie-lyubvi",
+      "label": "Сохранение любви",
+      "terms": [
+        "Сохранение любви"
+      ],
+      "seed": [
+        "shlom-bayt-ponimanie.html",
+        "dva-svetilnika.html"
+      ]
+    },
+    {
+      "id": "tora-i-semya",
+      "label": "Тора и семья",
+      "terms": [
+        "Тора и семья"
+      ],
+      "seed": [
+        "teshuva-shlom-bayit.html",
+        "tshuva-i-blizkie.html",
+        "tsenit-to-chto-imeesh.html",
+        "books.html"
+      ]
+    },
+    {
+      "id": "tshuva",
+      "label": "Тшува",
+      "terms": [
+        "Тшува"
+      ],
+      "seed": [
+        "teshuva-shlom-bayit.html",
+        "nikogda-ne-pozdno-vernutsya.html",
+        "tshuva-i-blizkie.html"
+      ]
+    },
+    {
+      "id": "tshuva-i-semeynye-otnosheniya",
+      "label": "Тшува и семейные отношения",
+      "terms": [
+        "Тшува и семейные отношения"
+      ],
+      "seed": [
+        "teshuva-shlom-bayit.html",
+        "tshuva-i-blizkie.html"
+      ]
+    },
+    {
+      "id": "uvazhenie-suprugov",
+      "label": "Уважение супругов",
+      "terms": [
+        "Уважение супругов"
+      ],
+      "seed": [
+        "roditeli-i-shlom-bayt.html",
+        "pravota-ili-shlom-bayt.html",
+        "teshuva-shlom-bayit.html",
+        "gnev-obidy-unizhenie-v-seme.html"
+      ]
+    },
+    {
+      "id": "unizhenie-v-seme",
+      "label": "Унижение в семье",
+      "terms": [
+        "Унижение в семье"
+      ],
+      "seed": [
+        "gnev-obidy-unizhenie-v-seme.html"
+      ]
+    },
+    {
+      "id": "chetyre-prostranstva-shlom-bayt",
+      "label": "Четыре пространства шлом-байт",
+      "terms": [
+        "Четыре пространства шлом-байт"
+      ],
+      "seed": [
+        "chetyre-prostranstva-shlom-bayt.html"
+      ]
+    },
+    {
+      "id": "shiduh",
+      "label": "Шидух",
+      "terms": [
+        "Шидух"
+      ],
+      "seed": [
+        "alef-i-bet.html"
+      ]
+    },
+    {
+      "id": "emotsionalnaya-zavisimost",
+      "label": "Эмоциональная зависимость",
+      "terms": [
+        "Эмоциональная зависимость"
+      ],
+      "seed": [
+        "love-or-emotional-dependence.html"
+      ]
+    },
+    {
+      "id": "ayn-a-ra",
+      "label": "Айн а-ра",
+      "terms": [
+        "Айн а-ра",
+        "айн ара",
+        "сглаз"
+      ],
+      "seed": [
+        "ain-a-ra.html"
+      ]
+    },
+    {
+      "id": "akarat-a-tov",
+      "label": "Акарат а-тов",
+      "terms": [
+        "Акарат а-тов"
+      ],
+      "seed": [
+        "pochitanie-roditeley.html",
+        "tsenit-to-chto-imeesh.html"
+      ]
+    },
+    {
+      "id": "ashkafa",
+      "label": "Ашкафа",
+      "terms": [
+        "Ашкафа"
+      ],
+      "seed": [
+        "emuna-i-bitahon-verstka.html",
+        "pochemu-pravedniki-stradayut.html"
+      ]
+    },
+    {
+      "id": "baal-tshuva",
+      "label": "Бааль тшува",
+      "terms": [
+        "Бааль тшува"
+      ],
+      "seed": [
+        "nikogda-ne-pozdno-vernutsya.html"
+      ]
+    },
+    {
+      "id": "besprichinnaya-nenavist",
+      "label": "Беспричинная ненависть",
+      "terms": [
+        "Беспричинная ненависть"
+      ],
+      "seed": [
+        "my-zhdem-mashiakha.html",
+        "dom-v-kotorom-zhdali-mashiakha.html"
+      ]
+    },
+    {
+      "id": "bitahon",
+      "label": "Битахон",
+      "terms": [
+        "Битахон",
+        "битахон",
+        "битахон"
+      ],
+      "seed": [
+        "emuna-i-bitahon-verstka.html"
+      ]
+    },
+    {
+      "id": "blagodarnost",
+      "label": "Благодарность",
+      "terms": [
+        "Благодарность"
+      ],
+      "seed": [
+        "kak-perestat-sravnivat-sebya.html",
+        "pochitanie-roditeley.html",
+        "tsenit-to-chto-imeesh.html"
+      ]
+    },
+    {
+      "id": "bozhestvennaya-spravedlivost",
+      "label": "Божественная справедливость",
+      "terms": [
+        "Божественная справедливость"
+      ],
+      "seed": [
+        "pochemu-pravedniki-stradayut.html"
+      ]
+    },
+    {
+      "id": "vera-vo-vsevyshnego",
+      "label": "Вера во Всевышнего",
+      "terms": [
+        "Вера во Всевышнего"
+      ],
+      "seed": [
+        "emuna-i-bitahon-verstka.html",
+        "pochemu-pravedniki-stradayut.html"
+      ]
+    },
+    {
+      "id": "vozvraschenie-ko-vsevyshnemu",
+      "label": "Возвращение ко Всевышнему",
+      "terms": [
+        "Возвращение ко Всевышнему"
+      ],
+      "seed": [
+        "nikogda-ne-pozdno-vernutsya.html"
+      ]
+    },
+    {
+      "id": "doverie-vsevyshnemu",
+      "label": "Доверие Всевышнему",
+      "terms": [
+        "Доверие Всевышнему"
+      ],
+      "seed": [
+        "emuna-i-bitahon-verstka.html"
+      ]
+    },
+    {
+      "id": "druzhba",
+      "label": "Дружба",
+      "terms": [
+        "Дружба"
+      ],
+      "seed": [
+        "odinochestvo-cheloveka-v-svete-tory.html"
+      ]
+    },
+    {
+      "id": "dusha-cheloveka",
+      "label": "Душа человека",
+      "terms": [
+        "Душа человека"
+      ],
+      "seed": [
+        "tayna-yamochki.html"
+      ]
+    },
+    {
+      "id": "evreyskaya-mudrost",
+      "label": "Еврейская мудрость",
+      "terms": [
+        "Еврейская мудрость"
+      ],
+      "seed": [
+        "ain-a-ra.html",
+        "tayna-yamochki.html"
+      ]
+    },
+    {
+      "id": "evreyskie-predaniya",
+      "label": "Еврейские предания",
+      "terms": [
+        "Еврейские предания"
+      ],
+      "seed": [
+        "tayna-yamochki.html"
+      ]
+    },
+    {
+      "id": "evreyskie-sueveriya",
+      "label": "Еврейские суеверия",
+      "terms": [
+        "Еврейские суеверия"
+      ],
+      "seed": [
+        "ain-a-ra.html"
+      ]
+    },
+    {
+      "id": "evreyskie-tsennosti",
+      "label": "Еврейские ценности",
+      "terms": [
+        "Еврейские ценности"
+      ],
+      "seed": [
+        "pochitanie-roditeley.html",
+        "tsenit-to-chto-imeesh.html"
+      ]
+    },
+    {
+      "id": "evreyskoe-edinstvo",
+      "label": "Еврейское единство",
+      "terms": [
+        "Еврейское единство"
+      ],
+      "seed": [
+        "my-zhdem-mashiakha.html"
+      ]
+    },
+    {
+      "id": "zhiznennye-ispytaniya",
+      "label": "Жизненные испытания",
+      "terms": [
+        "Жизненные испытания"
+      ],
+      "seed": [
+        "emuna-i-bitahon-verstka.html",
+        "pochemu-pravedniki-stradayut.html"
+      ]
+    },
+    {
+      "id": "zavist",
+      "label": "Зависть",
+      "terms": [
+        "Зависть"
+      ],
+      "seed": [
+        "kak-perestat-sravnivat-sebya.html"
+      ]
+    },
+    {
+      "id": "iudaizm",
+      "label": "Иудаизм",
+      "terms": [
+        "Иудаизм"
+      ],
+      "seed": [
+        "ain-a-ra.html"
+      ]
+    },
+    {
+      "id": "kak-nauchitsya-govorit-net",
+      "label": "Как научиться говорить нет",
+      "terms": [
+        "Как научиться говорить нет"
+      ],
+      "seed": [
+        "kak-nauchitsya-govorit-net.html"
+      ]
+    },
+    {
+      "id": "lyubov-k-blizhnemu",
+      "label": "Любовь к ближнему",
+      "terms": [
+        "Любовь к ближнему"
+      ],
+      "seed": [
+        "my-zhdem-mashiakha.html",
+        "odinochestvo-cheloveka-v-svete-tory.html",
+        "dom-v-kotorom-zhdali-mashiakha.html"
+      ]
+    },
+    {
+      "id": "mashiah",
+      "label": "Машиах",
+      "terms": [
+        "Машиах"
+      ],
+      "seed": [
+        "my-zhdem-mashiakha.html",
+        "dom-v-kotorom-zhdali-mashiakha.html"
+      ]
+    },
+    {
+      "id": "musar",
+      "label": "Мусар",
+      "terms": [
+        "Мусар"
+      ],
+      "seed": [
+        "pochemu-my-osuzhdaem-drugih-verstka.html",
+        "kto-ya-esli-menya-nikto-ne-tsenit.html",
+        "my-zhdem-mashiakha.html",
+        "kak-perestat-sravnivat-sebya.html"
+      ]
+    },
+    {
+      "id": "odinochestvo-cheloveka",
+      "label": "Одиночество человека",
+      "terms": [
+        "Одиночество человека"
+      ],
+      "seed": [
+        "odinochestvo-cheloveka-v-svete-tory.html"
+      ]
+    },
+    {
+      "id": "osuzhdenie-drugih",
+      "label": "Осуждение других",
+      "terms": [
+        "Осуждение других"
+      ],
+      "seed": [
+        "pochemu-my-osuzhdaem-drugih-verstka.html"
+      ]
+    },
+    {
+      "id": "pochemu-pravedniki-stradayut",
+      "label": "Почему праведники страдают",
+      "terms": [
+        "Почему праведники страдают"
+      ],
+      "seed": [
+        "pochemu-pravedniki-stradayut.html"
+      ]
+    },
+    {
+      "id": "priblizhenie-k-tore",
+      "label": "Приближение к Торе",
+      "terms": [
+        "Приближение к Торе"
+      ],
+      "seed": [
+        "nikogda-ne-pozdno-vernutsya.html"
+      ]
+    },
+    {
+      "id": "prinyatie-cheloveka",
+      "label": "Принятие человека",
+      "terms": [
+        "Принятие человека"
+      ],
+      "seed": [
+        "pochemu-my-osuzhdaem-drugih-verstka.html"
+      ]
+    },
+    {
+      "id": "proschenie",
+      "label": "Прощение",
+      "terms": [
+        "Прощение"
+      ],
+      "seed": [
+        "dom-v-kotorom-zhdali-mashiakha.html"
+      ]
+    },
+    {
+      "id": "radost-svoey-dole",
+      "label": "Радость своей доле",
+      "terms": [
+        "Радость своей доле"
+      ],
+      "seed": [
+        "kak-perestat-sravnivat-sebya.html",
+        "tsenit-to-chto-imeesh.html"
+      ]
+    },
+    {
+      "id": "raskayanie-v-iudaizme",
+      "label": "Раскаяние в иудаизме",
+      "terms": [
+        "Раскаяние в иудаизме"
+      ],
+      "seed": [
+        "nikogda-ne-pozdno-vernutsya.html"
+      ]
+    },
+    {
+      "id": "samouvazhenie",
+      "label": "Самоуважение",
+      "terms": [
+        "Самоуважение"
+      ],
+      "seed": [
+        "kto-ya-esli-menya-nikto-ne-tsenit.html",
+        "kak-nauchitsya-govorit-net.html"
+      ]
+    },
+    {
+      "id": "svoboda-vybora",
+      "label": "Свобода выбора",
+      "terms": [
+        "Свобода выбора"
+      ],
+      "seed": [
+        "kto-ya-esli-menya-nikto-ne-tsenit.html"
+      ]
+    },
+    {
+      "id": "sglaz-v-iudaizme",
+      "label": "Сглаз в иудаизме",
+      "terms": [
+        "Сглаз в иудаизме"
+      ],
+      "seed": [
+        "ain-a-ra.html"
+      ]
+    },
+    {
+      "id": "smirenie",
+      "label": "Смирение",
+      "terms": [
+        "Смирение"
+      ],
+      "seed": [
+        "kto-ya-esli-menya-nikto-ne-tsenit.html"
+      ]
+    },
+    {
+      "id": "sravnenie-sebya-s-drugimi",
+      "label": "Сравнение себя с другими",
+      "terms": [
+        "Сравнение себя с другими"
+      ],
+      "seed": [
+        "kak-perestat-sravnivat-sebya.html"
+      ]
+    },
+    {
+      "id": "talmud",
+      "label": "Талмуд",
+      "terms": [
+        "Талмуд"
+      ],
+      "seed": [
+        "tayna-yamochki.html"
+      ]
+    },
+    {
+      "id": "tora",
+      "label": "Тора",
+      "terms": [
+        "Тора"
+      ],
+      "seed": [
+        "pochemu-pravedniki-stradayut.html",
+        "ain-a-ra.html",
+        "tayna-yamochki.html"
+      ]
+    },
+    {
+      "id": "tora-i-psihologiya",
+      "label": "Тора и психология",
+      "terms": [
+        "Тора и психология"
+      ],
+      "seed": [
+        "pochemu-my-osuzhdaem-drugih-verstka.html",
+        "odinochestvo-cheloveka-v-svete-tory.html",
+        "kak-nauchitsya-govorit-net.html"
+      ]
+    },
+    {
+      "id": "umenie-tsenit-to-chto-imeesh",
+      "label": "Умение ценить то, что имеешь",
+      "terms": [
+        "Умение ценить то, что имеешь"
+      ],
+      "seed": [
+        "tsenit-to-chto-imeesh.html"
+      ]
+    },
+    {
+      "id": "hesed",
+      "label": "Хесед",
+      "terms": [
+        "Хесед"
+      ],
+      "seed": [
+        "odinochestvo-cheloveka-v-svete-tory.html"
+      ]
+    },
+    {
+      "id": "chuvstvo-viny",
+      "label": "Чувство вины",
+      "terms": [
+        "Чувство вины"
+      ],
+      "seed": [
+        "kak-nauchitsya-govorit-net.html"
+      ]
+    },
+    {
+      "id": "emuna",
+      "label": "Эмуна",
+      "terms": [
+        "Эмуна",
+        "эмуна"
+      ],
+      "seed": [
+        "emuna-i-bitahon-verstka.html"
+      ]
+    },
+    {
+      "id": "yetzer-hara",
+      "label": "Йецер а-ра",
+      "terms": [
+        "йецер а ра",
+        "йецер hара",
+        "дурное начало",
+        "дурным началом"
+      ],
+      "seed": []
+    },
+    {
+      "id": "yetzer-tov",
+      "label": "Йецер тов",
+      "terms": [
+        "йецер тов",
+        "доброе начало"
+      ],
+      "seed": []
+    },
+    {
+      "id": "predatelstvo",
+      "label": "Предательство",
+      "terms": [
+        "предательство",
+        "предательства",
+        "предал"
+      ],
+      "seed": []
+    },
+    {
+      "id": "vosstanovlenie-doveriya",
+      "label": "Восстановление доверия",
+      "terms": [
+        "восстановить доверие",
+        "восстановление доверия",
+        "снова доверять"
+      ],
+      "seed": []
+    },
+    {
+      "id": "traditsii",
+      "label": "Еврейские традиции",
+      "terms": [
+        "еврейские традиции",
+        "еврейской традиции"
+      ],
+      "seed": []
+    },
+    {
+      "id": "strah",
+      "label": "Страх",
+      "terms": [
+        "страх",
+        "страхи"
+      ],
+      "seed": []
+    },
+    {
+      "id": "terpenie",
+      "label": "Терпение",
+      "terms": [
+        "терпение",
+        "терпения"
+      ],
+      "seed": []
+    },
+    {
+      "id": "otvetstvennost",
+      "label": "Ответственность",
+      "terms": [
+        "ответственность",
+        "ответственности"
+      ],
+      "seed": []
+    },
+    {
+      "id": "vospitanie",
+      "label": "Воспитание детей",
+      "terms": [
+        "воспитание детей",
+        "воспитания детей"
+      ],
+      "seed": []
+    },
+    {
+      "id": "krizis",
+      "label": "Кризис отношений",
+      "terms": [
+        "кризис отношений",
+        "семейный кризис"
+      ],
+      "seed": []
+    },
+    {
+      "id": "vnutrenniy-pokoy",
+      "label": "Внутренний покой",
+      "terms": [
+        "внутренний покой",
+        "внутреннего покоя"
+      ],
+      "seed": []
+    },
+    {
+      "id": "tora-i-zhizn",
+      "label": "Тора и повседневная жизнь",
+      "terms": [
+        "повседневная жизнь",
+        "повседневной жизни"
+      ],
+      "seed": []
+    }
+  ]
+}
