@@ -66,3 +66,36 @@ for name in sorted(set(items)|{'themes.html'}|{'topics/'+k+'.html' for k in page
  if BASE+name not in existing: ET.SubElement(ET.SubElement(root,q('url')),q('loc')).text=BASE+name
 ET.indent(tree); tree.write(p,encoding='utf-8',xml_declaration=True)
 print(f'{len(items)} publications including book; {len(groups)} active topics; {len(pages)} distinct landing pages')
+
+# Automatic article topic links
+for name in items:
+    if name == 'books.html':
+        continue
+    p = ROOT / name
+    raw = p.read_text(encoding='utf-8')
+    clean = re.sub(
+        r'<!-- article-topics-start -->.*?<!-- article-topics-end -->',
+        '', raw, flags=re.S)
+    links = {}
+    keys = sorted(groups, key=lambda k: k != 'shlom-bayt')
+    for k in keys:
+        t, ls = groups[k]
+        if name in ls and targets[k].startswith('topics/'):
+            links.setdefault(targets[k], t['label'])
+    if links:
+        tags = ' · '.join(
+            f'<a href="{esc(url)}">{esc(label)}</a>'
+            for url, label in list(links.items())[:5])
+        block = (
+            '<!-- article-topics-start -->'
+            '<nav aria-label="Темы публикации" '
+            'style="margin:24px 0;font-size:14px;'
+            'border-top:1px solid #d8c9a7;padding:12px;">'
+            '<strong>Темы публикации:</strong> '
+            + tags + '</nav>'
+            '<!-- article-topics-end -->')
+        pattern = r'</main>' if re.search(r'</main>', clean, re.I) else r'</body>'
+        clean = re.sub(pattern, lambda m: block + m.group(0),
+                       clean, count=1, flags=re.I)
+    if clean != raw:
+        p.write_text(clean, encoding='utf-8')
