@@ -22,18 +22,21 @@
 .qa-action[aria-disabled=true]{cursor:default;opacity:.65}
 .qa-list-heading{font:700 1.35rem Georgia,"Times New Roman",serif;margin:12px 0}
 .qa-status{color:#5d5c59;font-size:.95rem;line-height:1.5;margin:10px 0}
-.qa-answer-card{background:#fff;margin:0 0 22px;padding:24px 28px;border:1px solid #e8e2d4;border-radius:6px}
-.qa-meta{display:flex;gap:8px 14px;flex-wrap:wrap;color:#5e6570;font-size:.87rem;margin:0 0 12px;line-height:1.5}
+#qa-list{display:grid;gap:24px}
+.qa-answer-card{background:#fff;margin:0;padding:24px 28px;border:1px solid #c9b99b;border-radius:8px;box-shadow:0 3px 14px #2c21120b;min-width:0;box-sizing:border-box}
+.qa-meta{display:flex;align-items:flex-start;gap:8px 14px;flex-wrap:wrap;color:#5e6570;font-size:.87rem;margin:0 0 15px;line-height:1.5}
+.qa-meta-reader{display:flex;flex-wrap:wrap;gap:4px 12px;min-width:0;overflow-wrap:anywhere}
+.qa-received-date{margin-left:auto;text-align:right;color:#5e6570}
 .qa-topic-label{color:#193452;font-weight:600}
 .qa-question{font:700 1.22rem/1.5 Georgia,"Times New Roman",serif;margin:0 0 13px;color:#173353;white-space:pre-wrap;overflow-wrap:anywhere}
 .qa-author{font-size:.92rem;font-weight:600;color:#193452;margin:18px 0 9px}
-.qa-author::before{content:"";display:block;width:50%;height:1px;background:#c9c0ad;margin:0 auto 16px}
+.qa-author::before{content:"";display:block;width:100%;height:1px;background:#d9cfbe;margin:0 0 16px}
 .qa-body{font:1.07rem/1.75 Georgia,"Times New Roman",serif;color:#262521;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;text-align:left}
 .qa-note{font-size:.87rem;line-height:1.6;color:#5d5c59;margin:32px 0 0}
 .qa-label{font-size:.93rem;font-weight:600;color:#193452}
 .qa-card-anchor{scroll-margin-top:16px}
 .qa-main a:focus-visible,.qa-main button:focus-visible,.qa-main input:focus-visible{outline:2px solid #a87d33;outline-offset:3px}
-@media(max-width:600px){.qa-main{padding:24px 12px 38px}.qa-lead{font-size:.97rem}.qa-answer-card{padding:17px 15px}.qa-body{font-size:1.02rem;line-height:1.65}.qa-topics{gap:6px}.qa-topic{font-size:.82rem;padding:8px 9px}.qa-question{font-size:1.14rem}}
+@media(max-width:600px){.qa-main{padding:24px 12px 38px}.qa-lead{font-size:.97rem}.qa-answer-card{padding:17px 15px}.qa-body{font-size:1.02rem;line-height:1.65}.qa-topics{gap:6px}.qa-topic{font-size:.82rem;padding:8px 9px}.qa-question{font-size:1.14rem}.qa-meta{gap:6px 12px}.qa-received-date{font-size:.82rem}#qa-list{gap:18px}}
 </style>
 <script src="analytics.js" defer></script>
 </head>
@@ -84,6 +87,13 @@ const qaSearch=document.getElementById("qa-search"),qaList=document.getElementBy
 let qaItems=[], qaTopic="all", qaLoaded=false;
 const qaNorm=s=>String(s||"").toLocaleLowerCase("ru").replace(/ё/g,"е").replace(/[^\p{L}\p{N}\s]/gu," ").replace(/\s+/g," ").trim();
 const qaDate=new Intl.DateTimeFormat("ru-RU",{year:"numeric",month:"long",day:"numeric",timeZone:"Europe/Moscow"});
+const qaReceivedTime=x=>typeof x.receivedAt==="string"&&x.receivedAt.trim()?Date.parse(x.receivedAt):NaN;
+function qaCompare(a,b){
+ const da=qaReceivedTime(a),db=qaReceivedTime(b);
+ if(Number.isFinite(da)&&Number.isFinite(db)&&da!==db)return db-da;
+ if(Number.isFinite(da)!==Number.isFinite(db))return Number.isFinite(db)?1:-1;
+ return Date.parse(b.publishedAt)-Date.parse(a.publishedAt);
+}
 function qaEl(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
 function qaRender(){
  if(!qaLoaded)return;const tokens=qaNorm(qaSearch.value).split(" ").filter(Boolean);
@@ -92,15 +102,21 @@ function qaRender(){
  qaStatus.textContent=result.length?((tokens.length||qaTopic!=="all")?"Найдено: "+result.length:"Опубликовано: "+qaItems.length):qaItems.length?"По вашему запросу ничего не найдено. Попробуйте другое слово или выберите «Все вопросы».":"Пока нет опубликованных вопросов и ответов.";
  for(const x of result){
  const card=qaEl("article","qa-answer-card qa-card-anchor");card.id="q-"+x.id;
- const meta=qaEl("div","qa-meta"),d=qaEl("time",null,qaDate.format(new Date(x.publishedAt)));d.dateTime=x.publishedAt;
- meta.append(d,qaEl("span","qa-topic-label",QA_LABELS[x.topic]));
- if(x.reader)meta.append(qaEl("span",null,x.reader));
+ const meta=qaEl("div","qa-meta"),readerMeta=qaEl("div","qa-meta-reader");
+ readerMeta.append(qaEl("span","qa-topic-label",QA_LABELS[x.topic]));
+ if(x.reader)readerMeta.append(qaEl("span",null,x.reader));
+ meta.append(readerMeta);
+ const received=qaReceivedTime(x);
+ if(Number.isFinite(received)){
+ const date=qaEl("time","qa-received-date","Вопрос от "+qaDate.format(new Date(received)));
+ date.dateTime=new Date(received).toISOString();meta.append(date);
+ }else{meta.append(qaEl("span","qa-received-date","Дата вопроса не указана"));}
  card.append(meta,qaEl("h3","qa-question","Вопрос: "+x.question),qaEl("p","qa-author","Отвечает Ариэль-Эльханан Осипов"),qaEl("p","qa-body",x.answer));qaList.append(card);
  }
 }
 function qaReceive(payload){
  if(!payload||!Array.isArray(payload.items)){qaStatus.textContent="Не удалось загрузить ответы. Попробуйте обновить страницу.";return;}
- qaItems=payload.items.filter(x=>x&&typeof x.id==="string"&&/^[a-zA-Z0-9_-]+$/.test(x.id)&&Object.hasOwn(QA_LABELS,x.topic)&&typeof x.question==="string"&&typeof x.answer==="string"&&Number.isFinite(Date.parse(x.publishedAt))).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt));
+ qaItems=payload.items.filter(x=>x&&typeof x.id==="string"&&/^[a-zA-Z0-9_-]+$/.test(x.id)&&Object.hasOwn(QA_LABELS,x.topic)&&typeof x.question==="string"&&typeof x.answer==="string"&&Number.isFinite(Date.parse(x.publishedAt))).sort(qaCompare);
  qaLoaded=true;qaRender();
  if(location.hash.startsWith("#q-")){const target=document.getElementById(location.hash.slice(1));if(target)target.scrollIntoView();}
 }
