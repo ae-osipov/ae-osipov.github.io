@@ -116,6 +116,42 @@
   overflow-wrap:anywhere;
   color:#243b59;
 }
+section.container:has(.media-showcase) {
+  width:84%;
+  max-width:800px;
+  padding:0;
+  box-sizing:border-box;
+}
+section.container:has(.media-showcase) > div {
+  padding:14px 8px !important;
+}
+section.container:has(.media-showcase) h2 {
+  font-size:clamp(19px,5.2vw,27px);
+  margin-bottom:14px !important;
+}
+.media-showcase {
+  gap:8px;
+}
+.media-card {
+  padding:10px 8px;
+  font-size:clamp(12px,3.2vw,15px);
+  line-height:1.4;
+  text-wrap:balance;
+}
+.media-card img {
+  top:10px;
+  left:8px;
+  width:32px;
+  height:34px;
+}
+.media-card h3 {
+  min-height:34px;
+  margin:0 0 8px 39px;
+  font-size:clamp(13px,3.5vw,17px);
+}
+.media-card > div[style*="height:1px"] {
+  margin:7px auto !important;
+}
 </style>
 
 <section class="container" style="margin:30px auto;">
