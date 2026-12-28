@@ -8,7 +8,28 @@
 <link rel="canonical" href="https://ae-osipov.github.io/vopros-otvet.html">
 <link rel="icon" type="image/png" href="favicon.png" sizes="96x96">
 <link rel="stylesheet" href="styles.css">
-<style>
+<style>section:has(> #new-ask){
+padding:8px !important;
+}
+#new-ask input:not([type="checkbox"]):not([type="hidden"]){
+height:49px !important;
+min-height:49px !important;
+}
+#new-ask textarea{
+height:170px !important;
+min-height:170px !important;
+}
+#new-ask label:has(input[type="checkbox"]){
+position:relative;
+display:block;
+padding-left:34px;
+}
+#new-ask label input[type="checkbox"]{
+position:absolute;
+left:0;
+top:4px;
+margin:0;
+}
  #new-ask{
 padding:16px !important;
 gap:10px !important;
