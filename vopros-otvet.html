@@ -44,6 +44,23 @@
 .qa-card-anchor{scroll-margin-top:16px}
 .qa-main a:focus-visible,.qa-main button:focus-visible,.qa-main input:focus-visible{outline:2px solid #a87d33;outline-offset:3px}
 @media(max-width:600px){.qa-main{padding:24px 12px 38px}.qa-lead{font-size:.97rem}.qa-answer-card{padding:17px 15px}.qa-body{font-size:1.02rem;line-height:1.65}.qa-topics{gap:6px}.qa-topic{font-size:.82rem;padding:8px 9px}.qa-question{font-size:1.14rem}.qa-meta{gap:6px 12px}.qa-received-date{font-size:.82rem}#qa-list{gap:18px}}
+
+/* Match the reader reviews form without changing its behavior. */
+#new-question{box-sizing:border-box;background:#fffdf8;border:1px solid var(--line);border-radius:3px;padding:32px;color:var(--ink)}
+#new-question h2{font-size:clamp(28px,3vw,38px);margin:0 0 13px;letter-spacing:-.025em}
+#new-ask{margin-top:24px;display:grid;gap:12px}
+#new-ask>label{font-weight:650;font-size:15px}
+#new-ask input:not([type=checkbox]),#new-ask textarea{box-sizing:border-box;width:100%;border:1px solid #aeb1b0;background:white;min-height:46px;padding:12px 14px;color:var(--ink);font:16px/1.5 system-ui,sans-serif;border-radius:3px}
+#new-ask textarea{resize:vertical;min-height:135px}
+#new-ask .review-consent{display:flex;align-items:flex-start;gap:10px;font-weight:400;line-height:1.5;font-size:15px}
+#new-ask .review-consent input{accent-color:#17232f;width:18px;height:18px;flex:none;margin:3px 4px 3px 4px}
+#new-ask .button{justify-self:start;margin-top:3px}
+#new-ask #new-status:empty{display:none}
+#new-question[hidden]{display:none}
+@media(max-width:760px){#new-question{padding:20px 17px}#new-ask .button{width:100%}}
+#new-ask .qa-age-city{display:grid;grid-template-columns:minmax(0, max(28%, 7.5rem)) minmax(0,1fr);column-gap:12px;row-gap:12px;align-items:end;min-width:0}
+#new-ask .qa-age-city label{font-weight:650;font-size:15px;margin:0;line-height:1.5}
+#new-ask .qa-age-city input{min-width:0;margin:0;align-self:stretch}
 </style>
 <script src="analytics.js" defer></script>
 </head>
@@ -162,10 +179,12 @@ section.innerHTML=`
 </select>
 <label>Имя или псевдоним</label>
 <input type="text" name="name" maxlength="80" required>
-<label>Возраст (18+)</label>
-<input name="age" type="number" min="18" max="120" required>
-<label>Город</label>
-<input type="text" name="city" maxlength="100" required>
+<div class="qa-age-city">
+<label for="qa-age">Возраст (18+)</label>
+<label for="qa-city">Город</label>
+<input id="qa-age" name="age" type="number" min="18" max="120" required>
+<input id="qa-city" type="text" name="city" maxlength="100" required>
+</div>
 <label>Электронная почта для ответа</label>
 <input name="email" type="email" maxlength="254" required>
 <label>Ваш вопрос</label>
