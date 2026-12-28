@@ -34,75 +34,52 @@
 <section class="container page-section narrow">
 <h1 class="page-title">Отзывы читателей</h1>
 <p class="review-intro">Ваше мнение важно для автора.</p>
-<div id="thanks" class="review-success" role="status" hidden>Спасибо! Ваш отзыв отправлен на рассмотрение автору.</div>
 <section id="published" class="published-reviews" aria-labelledby="published-title"><h2 id="published-title">Опубликованные отзывы</h2><div class="review-tabs" role="group" aria-label="Категории отзывов"><button type="button" data-topic="all" aria-pressed="true">Все</button><button type="button" data-topic="book" aria-pressed="false">Книга</button><button type="button" data-topic="articles" aria-pressed="false">Статьи</button><button type="button" data-topic="video" aria-pressed="false">Видео</button></div><select id="filter" hidden aria-label="Категория отзывов"><option value="all">Все отзывы</option><option value="book">О книге</option><option value="articles">О статьях</option><option value="video">О видео</option></select><div id="review-list" aria-live="polite">Пока нет опубликованных отзывов.</div></section><div class="review-panel">
 <h2>Оставить отзыв</h2>
 <p class="review-note">Поделитесь впечатлениями о книге, статьях или видео. Отзывы публикуются только после проверки автором.</p>
-<form id="review-form" action="https://formsubmit.co/gr.osipov@yandex.ru" method="POST" class="review-form">
-<input type="hidden" name="_subject" value="Новый отзыв с авторского сайта">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://ae-osipov.github.io/reviews.html?sent=1">
-<div class="review-honey" aria-hidden="true"><label>Оставьте это поле пустым<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
-<label for="review-name">Имя или псевдоним <span class="optional">(необязательно)</span></label>
-<input id="review-name" name="Имя или псевдоним" type="text" maxlength="60" placeholder="Как к вам обращаться" autocomplete="nickname">
-<label for="topic">Тема отзыва</label><select id="topic" name="Тема" required style="width:100%;padding:12px;font:inherit;border:1px solid #aaa;border-radius:4px;background:white;color:#121f2b"><option value="book">О книге</option><option value="articles">О статьях</option><option value="video">О видео</option></select><fieldset class="rating-fieldset">
-<legend>Оценка</legend>
-<div class="rating-options">
-<label><input type="radio" name="Оценка" value="1 из 5" required><span>1 <span aria-hidden="true">★</span></span></label>
-<label><input type="radio" name="Оценка" value="2 из 5"><span>2 <span aria-hidden="true">★</span></span></label>
-<label><input type="radio" name="Оценка" value="3 из 5"><span>3 <span aria-hidden="true">★</span></span></label>
-<label><input type="radio" name="Оценка" value="4 из 5"><span>4 <span aria-hidden="true">★</span></span></label>
-<label><input type="radio" name="Оценка" value="5 из 5"><span>5 <span aria-hidden="true">★</span></span></label>
-</div>
-</fieldset>
-<label for="review-text">Ваш отзыв</label>
-<textarea id="review-text" name="Отзыв" rows="6" minlength="10" maxlength="2000" required placeholder="Поделитесь своими впечатлениями…"></textarea>
-<label class="review-consent"><input type="checkbox" name="Разрешение публикации" value="Разрешаю публиковать отзыв вместе с указанным именем или псевдонимом"><span>Разрешаю опубликовать отзыв вместе с указанным именем или псевдонимом.</span></label>
+<div class="review-form">
+<p class="review-note">Заполните форму Google. После отправки появится подтверждение, что отзыв получен.</p>
 <p class="review-privacy"><a href="privacy.html">Политика конфиденциальности</a>. Не указывайте адрес, телефон или другие личные данные. Если вы не разрешили публикацию, отзыв останется личным сообщением автору.</p>
-<button class="button primary" type="submit">Отправить отзыв</button>
-</form>
+<a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLScn1a-szZx8337B8zcmRuDV5gwRytDcv7R3s9MeCjG0cEqEgw/viewform?hl=ru">Перейти к форме отзыва</a>
+</div>
 </div>
 
 <a href="books.html" class="text-link">Вернуться к книге</a>
 </section>
 <script>
-(function(){if(new URLSearchParams(location.search).get('sent')==='1'){document.getElementById('thanks').hidden=false;}})();
-document.getElementById('review-form').addEventListener('submit',async function(e){
-e.preventDefault();
-const f=this;
-const b=f.querySelector('button[type="submit"]');
-const d=new FormData(f);
-b.disabled=true;
-b.textContent='Отправляем…';
+(async()=>{
+const el=document.getElementById('review-list');
+const filter=document.getElementById('filter');
+const labels={book:'О книге',articles:'О статьях',video:'О видео'};
+const q=new URLSearchParams(location.search).get('topic');
+if(Object.prototype.hasOwnProperty.call(labels,q))filter.value=q;
+const tabs=[...document.querySelectorAll('[data-topic]')];
+function sync(){tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.topic===filter.value)));}
+sync();
+tabs.forEach(b=>b.addEventListener('click',()=>{filter.value=b.dataset.topic;sync();filter.dispatchEvent(new Event('change'));}));
 try{
-const r=await fetch('https://script.google.com/macros/s/AKfycbz1p7e_MR27W9nbOk8rK_fP_S5_4lwEXSMqnegWGeFtB8GaNvPdbsJbU90Y6s-x93go/exec',{
-method:'POST',
-headers:{'Content-Type':'text/plain'},
-body:JSON.stringify({
-name:d.get('Имя или псевдоним')||'',
-topic:d.get('Тема'),
-rating:String(d.get('Оценка')).charAt(0),
-review:d.get('Отзыв'),
-consent:d.has('Разрешение публикации'),
-website:d.get('_honey')||''
-})
-});
-const result=await r.json();
-if(!result.ok)throw new Error();
-f.reset();
-const t=document.getElementById('thanks');
-t.hidden=false;
-t.scrollIntoView({behavior:'smooth'});
-}catch(err){
-alert('Не удалось подтвердить отправку. Не отправляйте отзыв повторно до проверки.');
-}finally{
-b.disabled=false;
-b.textContent='Отправить отзыв';
+const r=await fetch('reviews.json');
+if(!r.ok)throw Error();
+const data=await r.json();
+if(!Array.isArray(data))throw Error();
+function render(){
+el.textContent='';
+for(const item of data){
+const category=item.category||'book';
+if(!Object.prototype.hasOwnProperty.call(labels,category))continue;
+if(filter.value!=='all'&&filter.value!==category)continue;
+if(!Number.isInteger(item.rating)||item.rating<1||item.rating>5||typeof item.text!=='string')continue;
+const a=document.createElement('article');a.className='content-panel';
+const h=document.createElement('h3');h.textContent=(item.name||'Читатель')+' — '+item.rating+'/5';
+const c=document.createElement('p');c.textContent=labels[category];
+const t=document.createElement('p');t.textContent=item.text;
+a.append(h,c,t);el.append(a);
 }
-});
-</script>
-<script>
-(async()=>{const el=document.getElementById('review-list'),filter=document.getElementById('filter'),topic=document.getElementById('topic');const q=new URLSearchParams(location.search).get('topic');if([...topic.options].some(o=>o.value===q)){topic.value=q;filter.value=q;}const tabs=[...document.querySelectorAll('[data-topic]')];function sync(){tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.topic===filter.value)));}sync();tabs.forEach(b=>b.addEventListener('click',()=>{filter.value=b.dataset.topic;if(filter.value!=='all')topic.value=filter.value;sync();filter.dispatchEvent(new Event('change'));}));try{const r=await fetch('reviews.json');if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data))throw Error();function render(){el.textContent='';for(const item of data){const category=item.category||'book';if(!['book','articles','video'].includes(category))continue;if(filter.value!=='all'&&filter.value!==category)continue;if(!Number.isInteger(item.rating)||item.rating<1||item.rating>5||typeof item.text!=='string')continue;const a=document.createElement('article');a.className='content-panel';const h=document.createElement('h3');h.textContent=(item.name||'Читатель')+' — '+item.rating+'/5';const c=document.createElement('p');c.textContent=[...topic.options].find(o=>o.value===category)?.textContent||'Отзыв';const t=document.createElement('p');t.textContent=item.text;a.append(h,c,t);el.append(a);}if(!el.children.length)el.textContent='Пока нет опубликованных отзывов в этой категории.';}filter.addEventListener('change',render);render();}catch(e){el.textContent='Не удалось загрузить отзывы.';}})();
+if(!el.children.length)el.textContent='Пока нет опубликованных отзывов в этой категории.';
+}
+filter.addEventListener('change',render);render();
+}catch(e){el.textContent='Не удалось загрузить отзывы.';}
+})();
 </script></main>
 <footer class="site-footer"><div class="container footer-inner">
 <div class="copyright"><p>© 2026 Ариэль-Эльханан Осипов</p><p>Все права защищены.</p></div>
