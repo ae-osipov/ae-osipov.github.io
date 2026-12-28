@@ -275,5 +275,15 @@ btn.disabled=false;
 };
 })();
  </script>
+ <script>
+(()=>{
+const old=document.getElementById("qa-ask");
+const test=[...document.querySelectorAll("button")].find(b=>b.textContent.trim()==="Открыть новую форму (тест)");
+if(old&&test){
+test.textContent="Задать вопрос автору";
+old.style.display="none";
+}
+})();
+ </script>
 </body>
 </html>
