@@ -233,6 +233,7 @@ const data=Object.fromEntries(new FormData(f));
 for(const k of ["consent","identify","privacy"])
 data[k]=f.elements[k].checked;
 btn.disabled=true;
+msg.style.color="";
 msg.textContent="Отправляем вопрос…";
 try{
 const r=await fetch(link.href,{
@@ -242,7 +243,8 @@ body:JSON.stringify(data)
 });
 const result=await r.json();
 if(!result.ok)throw Error();
-msg.textContent="Спасибо! Ваш вопрос принят.";
+msg.textContent="Ваше письмо успешно отправлено.";
+msg.style.color="#23733b";
 f.reset();
 syncQuestionTopic();
 f.elements.identify.disabled=true;
