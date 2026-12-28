@@ -130,6 +130,89 @@ if(QA_PUBLIC_URL){
  setTimeout(()=>{if(!qaLoaded&&qaStatus.textContent.includes("Загрузка"))qaStatus.textContent="Ответы пока не загрузились. Попробуйте обновить страницу.";},15000);
  }catch(e){document.getElementById("qa-connection").hidden=false;qaStatus.textContent="Архив пока не подключён.";}
 }else{document.getElementById("qa-connection").hidden=false;qaReceive({items:[]});}
-</script>
+</script> 
+ <script>
+(()=>{
+const link=document.getElementById("qa-ask");
+const section=document.createElement("section");
+section.hidden=true;
+section.style.cssText="max-width:680px;margin:24px auto;padding:20px";
+section.innerHTML=`
+<h2>Задать вопрос автору</h2>
+<form id="new-ask" style="display:grid;gap:12px">
+<label>Тема вопроса</label>
+<select name="topic" required>
+<option value="">Выберите тему</option>
+<option value="shlom">Шлом-байт</option>
+<option value="musar">Мусар</option>
+<option value="hashkafa">Ашкафа</option>
+<option value="teshuva">Тшува</option>
+<option value="psychology">Психология</option>
+<option value="values">Еврейские ценности</option>
+<option value="parables">Притчи</option>
+<option value="wisdom">Еврейская мудрость</option>
+</select>
+<label>Имя или псевдоним</label>
+<input name="name" maxlength="80" required>
+<label>Возраст (18+)</label>
+<input name="age" type="number" min="18" max="120" required>
+<label>Город</label>
+<input name="city" maxlength="100" required>
+<label>Электронная почта для ответа</label>
+<input name="email" type="email" maxlength="254" required>
+<label>Ваш вопрос</label>
+<textarea name="question" minlength="10" maxlength="6000" rows="6" required></textarea>
+<div hidden><input name="website" tabindex="-1" autocomplete="off"></div>
+<label><input name="consent" type="checkbox"> Разрешаю публикацию вопроса и ответа в обезличенном виде.</label>
+<label><input name="identify" type="checkbox" disabled> Разрешаю указать имя или псевдоним, возраст и город.</label>
+<label><input name="privacy" type="checkbox" required> Я ознакомился с <a href="privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a> и согласен на обработку данных для рассмотрения вопроса.</label>
+<p>Ваш email не публикуется. Не указывайте данные других людей. Вопросы не публикуются автоматически. Ответы не заменяют профессиональную помощь или руководство раввина.</p>
+<button type="submit" class="qa-action">Отправить вопрос</button>
+<p id="new-status" role="status"></p>
+</form>`;
+link.after(section);
+const test=document.createElement("button");
+test.type="button";
+test.className="qa-action";
+test.textContent="Открыть новую форму (тест)";
+link.after(test);
+test.onclick=()=>{
+section.hidden=false;
+section.scrollIntoView({behavior:"smooth"});
+};
+const f=document.getElementById("new-ask");
+f.elements.consent.onchange=()=>{
+f.elements.identify.disabled=!f.elements.consent.checked;
+if(!f.elements.consent.checked)
+f.elements.identify.checked=false;
+};
+f.onsubmit=async e=>{
+e.preventDefault();
+const msg=document.getElementById("new-status");
+const btn=f.querySelector("button");
+const data=Object.fromEntries(new FormData(f));
+for(const k of ["consent","identify","privacy"])
+data[k]=f.elements[k].checked;
+btn.disabled=true;
+msg.textContent="Отправляем вопрос…";
+try{
+const r=await fetch(link.href,{
+method:"POST",
+headers:{"Content-Type":"text/plain"},
+body:JSON.stringify(data)
+});
+const result=await r.json();
+if(!result.ok)throw Error();
+msg.textContent="Спасибо! Ваш вопрос принят.";
+f.reset();
+f.elements.identify.disabled=true;
+}catch(e){
+msg.textContent="Не удалось подтвердить отправку. Не отправляйте вопрос повторно до проверки.";
+}finally{
+btn.disabled=false;
+}
+};
+})();
+ </script>
 </body>
 </html>
