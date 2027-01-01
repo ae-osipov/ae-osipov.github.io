@@ -80,7 +80,7 @@ for name in items:
     keys = sorted(groups, key=lambda k: k != 'shlom-bayt')
     for k in keys:
         t, ls = groups[k]
-        if name in ls and targets[k].startswith('topics/'):
+        if name in ls:
             links.setdefault(targets[k], t['label'])
     if links:
         tags = ' · '.join(
