@@ -243,7 +243,8 @@
         "миддот"
       ],
       "seed": [
-        "alef-i-bet.html"
+        "alef-i-bet.html",
+        "gnev-obidy-unizhenie-v-seme.html"
       ]
     },
     {
@@ -712,7 +713,8 @@
         "Еврейское единство"
       ],
       "seed": [
-        "my-zhdem-mashiakha.html"
+        "my-zhdem-mashiakha.html",
+        "dom-v-kotorom-zhdali-mashiakha.html"
       ]
     },
     {
@@ -789,7 +791,8 @@
         "pochemu-my-osuzhdaem-drugih-verstka.html",
         "kto-ya-esli-menya-nikto-ne-tsenit.html",
         "my-zhdem-mashiakha.html",
-        "kak-perestat-sravnivat-sebya.html"
+        "kak-perestat-sravnivat-sebya.html",
+        "pochemu-pravedniki-stradayut.html"
       ]
     },
     {
@@ -1046,7 +1049,9 @@
         "еврейские традиции",
         "еврейской традиции"
       ],
-      "seed": []
+      "seed": [
+        "tayna-yamochki.html"
+      ]
     },
     {
       "id": "strah",
