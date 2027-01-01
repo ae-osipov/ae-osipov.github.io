@@ -198,7 +198,9 @@
         "gnev-obidy-unizhenie-v-seme.html",
         "pochemu-my-osuzhdaem-drugih-verstka.html",
         "kto-ya-esli-menya-nikto-ne-tsenit.html",
-        "tshuva-i-blizkie.html"
+        "tshuva-i-blizkie.html",
+        "pravota-ili-shlom-bayt.html",
+        "teshuva-shlom-bayit.html"
       ]
     },
     {
@@ -256,7 +258,8 @@
       "seed": [
         "roditeli-i-shlom-bayt.html",
         "pravota-ili-shlom-bayt.html",
-        "dva-svetilnika.html"
+        "dva-svetilnika.html",
+        "gnev-obidy-unizhenie-v-seme.html"
       ]
     },
     {
@@ -277,7 +280,8 @@
       ],
       "seed": [
         "pravota-ili-shlom-bayt.html",
-        "shlom-bayt-ponimanie.html"
+        "shlom-bayt-ponimanie.html",
+        "dva-svetilnika.html"
       ]
     },
     {
@@ -334,7 +338,14 @@
       "seed": [
         "pravota-ili-shlom-bayt.html",
         "pochemu-my-osuzhdaem-drugih-verstka.html",
-        "my-zhdem-mashiakha.html"
+        "my-zhdem-mashiakha.html",
+        "alef-i-bet.html",
+        "gnev-obidy-unizhenie-v-seme.html",
+        "kak-nauchitsya-govorit-net.html",
+        "kak-perestat-sravnivat-sebya.html",
+        "kto-ya-esli-menya-nikto-ne-tsenit.html",
+        "teshuva-shlom-bayit.html",
+        "tshuva-i-blizkie.html"
       ]
     },
     {
@@ -388,7 +399,8 @@
       "seed": [
         "roditeli-i-shlom-bayt.html",
         "pravota-ili-shlom-bayt.html",
-        "gnev-obidy-unizhenie-v-seme.html"
+        "gnev-obidy-unizhenie-v-seme.html",
+        "teshuva-shlom-bayit.html"
       ]
     },
     {
@@ -400,7 +412,16 @@
       "seed": [
         "chetyre-prostranstva-shlom-bayt.html",
         "shlom-bayt-ponimanie.html",
-        "books.html"
+        "books.html",
+        "alef-i-bet.html",
+        "dva-svetilnika.html",
+        "gnev-obidy-unizhenie-v-seme.html",
+        "love-or-emotional-dependence.html",
+        "pravota-ili-shlom-bayt.html",
+        "roditeli-i-shlom-bayt.html",
+        "teshuva-shlom-bayit.html",
+        "tshuva-i-blizkie.html",
+        "tsenit-to-chto-imeesh.html"
       ]
     },
     {
@@ -445,7 +466,8 @@
         "teshuva-shlom-bayit.html",
         "tshuva-i-blizkie.html",
         "tsenit-to-chto-imeesh.html",
-        "books.html"
+        "books.html",
+        "pochitanie-roditeley.html"
       ]
     },
     {
@@ -481,7 +503,9 @@
         "roditeli-i-shlom-bayt.html",
         "pravota-ili-shlom-bayt.html",
         "teshuva-shlom-bayit.html",
-        "gnev-obidy-unizhenie-v-seme.html"
+        "gnev-obidy-unizhenie-v-seme.html",
+        "shlom-bayt-ponimanie.html",
+        "dva-svetilnika.html"
       ]
     },
     {
