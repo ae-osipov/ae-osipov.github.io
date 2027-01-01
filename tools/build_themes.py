@@ -137,17 +137,14 @@ for name in items:
             byline = f'<span class="related-author">{esc(author)}</span>' if author else ''
             summary = f'<p>{esc(desc)}</p>' if desc else ''
             entries.append(
-                '<li><a href="' + esc(candidate) + '">' + esc(title) + '</a>'
+                '<li class="related-item"><a class="related-title" href="' + esc(candidate) + '">' + esc(title) + '</a>'
                 + byline + summary + '</li>')
 
         related_block = (
             '<!-- article-related-start -->'
-            '<section class="article-related" aria-labelledby="related-title" '
-            'style="max-width:800px;margin:28px auto 20px;padding:18px;'
-            'border-top:1px solid #d8c9a7;font:15px/1.55 Arial,sans-serif;color:#25333e;">'
-            '<h2 id="related-title" style="font:600 21px/1.3 Georgia,serif;'
-            'color:#142b40;margin:0 0 14px;">Материалы по теме</h2>'
-            '<ul style="margin:0;padding-left:22px;">'
+            '<section class="article-related" aria-labelledby="related-title">'
+            '<h2 id="related-title">Материалы по теме</h2>'
+            '<ul class="related-list">'
             + ''.join(entries) +
             '</ul></section>'
             '<!-- article-related-end -->')
