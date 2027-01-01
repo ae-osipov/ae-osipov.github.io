@@ -420,8 +420,7 @@
         "pravota-ili-shlom-bayt.html",
         "roditeli-i-shlom-bayt.html",
         "teshuva-shlom-bayit.html",
-        "tshuva-i-blizkie.html",
-        "tsenit-to-chto-imeesh.html"
+        "tshuva-i-blizkie.html"
       ]
     },
     {
@@ -465,7 +464,6 @@
       "seed": [
         "teshuva-shlom-bayit.html",
         "tshuva-i-blizkie.html",
-        "tsenit-to-chto-imeesh.html",
         "books.html",
         "pochitanie-roditeley.html"
       ]
@@ -806,7 +804,8 @@
         "kto-ya-esli-menya-nikto-ne-tsenit.html",
         "my-zhdem-mashiakha.html",
         "kak-perestat-sravnivat-sebya.html",
-        "pochemu-pravedniki-stradayut.html"
+        "pochemu-pravedniki-stradayut.html",
+        "tsenit-to-chto-imeesh.html"
       ]
     },
     {
