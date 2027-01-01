@@ -85,9 +85,9 @@ for name in items:
             for url, label in links.items())
         block = (
             '<!-- article-topics-start -->'
-            '<nav class="article-topic-tags" aria-label="Темы публикации" '
-            'style="margin:24px 0;font:14px/1.7 Arial,sans-serif;'
-            'color:#555;border-top:1px solid #d8c9a7;padding:12px 0;">'
+            '<nav aria-label="Темы публикации" '
+            'style="margin:24px 0;font-size:14px;'
+            'border-top:1px solid #d8c9a7;padding:12px;">'
             '<strong>Темы публикации:</strong> '
             + tags + '</nav>'
             '<!-- article-topics-end -->')
