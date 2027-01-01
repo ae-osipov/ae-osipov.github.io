@@ -60,7 +60,8 @@ article a { color: inherit; text-decoration: none; }
 <style>
 @media screen {
     main { width:100%; max-width:none; padding:0; }
-    main > nav { display:none!important; }
+    main > nav:not([aria-label="Темы публикации"]) { display:none!important; }
+    main > nav[aria-label="Темы публикации"] a { color:#0000ee!important; }
 }
 </style>
 
