@@ -30,12 +30,10 @@ for t in config['topics']:
   if name in t['seed']: matches.append(name)
  if matches: groups[t['id']]=(t,matches)
 # Identical result sets share one landing page; aliases remain visible in catalog.
-sets={}; targets={}; pages={}
+targets={}; pages={}
 for key,(t,ls) in groups.items():
- sig=tuple(sorted(ls))
  if len(ls)<2: targets[key]='themes.html#'+key; continue
- if sig in sets: targets[key]='topics/'+sets[sig]+'.html'; continue
- sets[sig]=key; targets[key]='topics/'+key+'.html'; pages[key]=(t,ls)
+ targets[key]='topics/'+key+'.html'; pages[key]=(t,ls)
 def listing(ls,prefix=''):
  return '<ul>'+''.join(f'<li><a href="{prefix}{esc(n)}">{esc(items[n][0])}</a><p>{esc(items[n][1])}</p></li>' for n in ls)+'</ul>'
 def page(title,desc,content,path,prefix=''):
@@ -44,8 +42,7 @@ folder=ROOT/'topics'; folder.mkdir(exist_ok=True)
 for p in folder.glob('*.html'):
  if p.stem not in pages: p.unlink()
 for key,(t,ls) in pages.items():
- aliases=[v[0]['label'] for k,v in groups.items() if targets[k]==targets[key] and k!=key]
- content=('<p>Связанные темы: '+esc(', '.join(aliases))+'</p>' if aliases else '')+listing(ls,'../')
+ content=listing(ls,'../')
  (folder/(key+'.html')).write_text(page(t['label'],'Авторские публикации по теме «'+t['label']+'».',content,targets[key],'../'),encoding='utf-8')
 content='<div class="topic-links">'+''.join(f'<a href="{esc(targets[k])}">{esc(t["label"])}</a>' for k,(t,ls) in groups.items())+'</div>'
 for k,(t,ls) in groups.items():
