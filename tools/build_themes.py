@@ -67,7 +67,7 @@ for name in sorted(set(items)|{'themes.html'}|{'topics/'+k+'.html' for k in page
 ET.indent(tree); tree.write(p,encoding='utf-8',xml_declaration=True)
 print(f'{len(items)} publications including book; {len(groups)} active topics; {len(pages)} distinct landing pages')
 
-# Article topic navigation and related materials, following the Toldot pattern.
+# Automatic article topic links
 for name in items:
     if name == 'books.html':
         continue
@@ -76,83 +76,26 @@ for name in items:
     clean = re.sub(
         r'<!-- article-topics-start -->.*?<!-- article-topics-end -->',
         '', raw, flags=re.S)
-    clean = re.sub(
-        r'<!-- article-related-start -->.*?<!-- article-related-end -->',
-        '', clean, flags=re.S)
-
-    article_topics = []
-    topic_targets = set()
-    for k, (t, ls) in groups.items():
-        if name in ls:
-            url = targets[k]
-            if url not in topic_targets:
-                topic_targets.add(url)
-                article_topics.append((url, t['label']))
-
-    if article_topics:
+    links = {}
+    keys = sorted(groups, key=lambda k: k != 'shlom-bayt')
+    for k in keys:
+        t, ls = groups[k]
+        if name in ls and targets[k].startswith('topics/'):
+            links.setdefault(targets[k], t['label'])
+    if links:
         tags = ' · '.join(
             f'<a href="{esc(url)}">{esc(label)}</a>'
-            for url, label in article_topics[:8])
-        topic_block = (
+            for url, label in list(links.items())[:5])
+        block = (
             '<!-- article-topics-start -->'
-            '<nav class="article-topic-tags" aria-label="Темы статьи" '
-            'style="max-width:800px;margin:0 auto;padding:0 18px 18px;'
-            'font:14px/1.7 Arial,sans-serif;color:#555;">'
-            '<strong>Темы:</strong> ' + tags + '</nav>'
+            '<nav aria-label="Темы публикации" '
+            'style="margin:24px 0;font-size:14px;'
+            'border-top:1px solid #d8c9a7;padding:12px;">'
+            '<strong>Темы публикации:</strong> '
+            + tags + '</nav>'
             '<!-- article-topics-end -->')
-
-        author_pattern = (
-            r'(<p\b[^>]*class=["\'][^"\']*\bauthor\b[^"\']*["\'][^>]*>.*?</p>)')
-        if re.search(author_pattern, clean, flags=re.I | re.S):
-            clean = re.sub(
-                author_pattern,
-                lambda m: m.group(1) + topic_block,
-                clean, count=1, flags=re.I | re.S)
-        else:
-            clean = re.sub(
-                r'(</h1>)',
-                lambda m: m.group(1) + topic_block,
-                clean, count=1, flags=re.I)
-
-    # Rank other articles by the number of shared, meaningful topics.
-    related_scores = collections.Counter()
-    for k, (t, ls) in groups.items():
-        if name in ls:
-            for candidate in ls:
-                if candidate != name and candidate != 'books.html' and candidate in items:
-                    related_scores[candidate] += 1
-
-    related = sorted(
-        related_scores,
-        key=lambda candidate: (-related_scores[candidate], items[candidate][0])
-    )[:5]
-
-    if related:
-        entries = []
-        for candidate in related:
-            title, desc, _, _ = items[candidate]
-            author_soup = soup(ROOT / candidate)
-            author_node = author_soup.select_one('.author, .article-signature')
-            author = author_node.get_text(' ', strip=True) if author_node else ''
-            byline = f'<span class="related-author">{esc(author)}</span>' if author else ''
-            summary = f'<p>{esc(desc)}</p>' if desc else ''
-            entries.append(
-                '<li class="related-item"><a class="related-title" href="' + esc(candidate) + '">' + esc(title) + '</a>'
-                + byline + summary + '</li>')
-
-        related_block = (
-            '<!-- article-related-start -->'
-            '<section class="article-related" aria-labelledby="related-title">'
-            '<h2 id="related-title">Материалы по теме</h2>'
-            '<ul class="related-list">'
-            + ''.join(entries) +
-            '</ul></section>'
-            '<!-- article-related-end -->')
-
-        clean = re.sub(
-            r'</main>',
-            lambda m: related_block + m.group(0),
-            clean, count=1, flags=re.I)
-
+        pattern = r'</main>' if re.search(r'</main>', clean, re.I) else r'</body>'
+        clean = re.sub(pattern, lambda m: block + m.group(0),
+                       clean, count=1, flags=re.I)
     if clean != raw:
         p.write_text(clean, encoding='utf-8')
