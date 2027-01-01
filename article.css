@@ -133,3 +133,29 @@
     text-underline-offset: 3px !important;
   }
 }
+
+
+/* Унификация всех вариантов ссылки возврата в тематический раздел */
+@media screen {
+  body:has(article) p:has(> a[href^="publications-"]) {
+    display: block !important;
+    margin: 18px 0 16px !important;
+    padding: 0 !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+  }
+  body:has(article) p:has(> a[href^="publications-"]) > a,
+  body:has(article) a.article-return {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 44px !important;
+    color: #76562d !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+    text-decoration: underline !important;
+    text-underline-offset: 3px !important;
+  }
+}
