@@ -106,3 +106,30 @@
     text-wrap: wrap !important;
   }
 }
+
+
+/* Единая стрелка возврата под каждой статьёй */
+@media screen {
+  .article-return {
+    display: block !important;
+    margin: 18px 0 16px !important;
+    padding: 0 !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+    color: #76562d !important;
+  }
+
+  .article-return a,
+  a.article-return {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 44px !important;
+    color: #76562d !important;
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+    text-decoration: underline !important;
+    text-underline-offset: 3px !important;
+  }
+}
