@@ -42,3 +42,29 @@
 .review-success{border:1px solid #829c83;padding:14px 18px;margin:0 0 17px;background:#edf3e9;color:#244c2a}
 @media(min-width:761px) and (max-width:950px){.header-inner{flex-wrap:wrap;justify-content:center;gap:5px;padding:14px 0 6px}.header-inner nav{justify-content:center;gap:20px}}
 @media(max-width:760px){.header-inner nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px;font-size:14px;text-align:center}.header-inner nav a{min-height:44px;display:flex;align-items:center;justify-content:center;padding:9px 0}.header-inner .brand{margin-top:5px;text-align:center}.review-intro{font-size:21px;margin:-8px 0 19px}.review-panel{padding:20px 17px}.review-form .button{width:100%}.rating-options{gap:5px}.rating-options label>span{font-size:15px}.review-privacy{font-size:12px}}
+
+
+/* Единый вид ссылок возврата под статьями */
+@media screen {
+  .article-return {
+    display: block !important;
+    margin: 18px 0 16px !important;
+    padding: 0 !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+    color: #76562d !important;
+  }
+  .article-return a,
+  a.article-return {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 44px !important;
+    color: #76562d !important;
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+    text-decoration: underline !important;
+    text-underline-offset: 3px !important;
+  }
+}
