@@ -40,7 +40,7 @@
 <section class="container page-section">
 <h1 class="page-title">Книга «Шлом-байт. Искусство разделять жизнь»</h1>
 <div class="book-grid">
-  <div class="cover-stage"><a href="books.html?read=1" aria-label="Открыть книгу «Шлом-байт. Искусство разделять жизнь»"><img src="book-cover.jpg" alt="Обложка книги «Шлом-байт. Искусство разделять жизнь» — Ариэль-Эльханан Осипов" width="660" height="978" fetchpriority="high"></a></div>
+  <div class="cover-stage"><a href="books.html?read=1" aria-label="Открыть книгу «Шлом-байт. Искусство разделять жизнь»"><img src="book-cover.jpg" alt="Обложка книги «Шлом-байт. Искусство разделять жизнь» — Ариэль-Эльханан Осипов" width="660" height="978" fetchpriority="high"></a><div class="reaction-counter" style="width:100%;margin:20px auto;text-align:center;"><h3 style="text-align:center;margin:0 0 15px;">Оцените книгу</h3><form id="rcdc-245222" method="post" action="https://api.reactioncount.com/api/reaction?url=https%3A%2F%2Fae-osipov.github.io%2Fbooks.html%23rcdc-245222" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;"><button type="submit" name="reaction" value="rcdc-245222-a" style="padding:12px 4px;border:1px solid #b49a65;border-radius:8px;background:#fff;color:#222;cursor:pointer;font:inherit;"><span style="display:block;font-size:26px;">👎</span><span>Не нравится</span><span class="rcdc-count" id="rcdc-245222-a-count"></span></button><button type="submit" name="reaction" value="rcdc-245222-b" style="padding:12px 4px;border:1px solid #b49a65;border-radius:8px;background:#fff;color:#222;cursor:pointer;font:inherit;"><span style="display:block;font-size:26px;">👍</span><span>Нравится</span><span class="rcdc-count" id="rcdc-245222-b-count"></span></button></form></div></div>
   <article class="book-info">
   <p class="byline">Ариэль-Эльханан Осипов</p>
   <h2>Шлом-байт<span>Искусство разделять жизнь</span></h2>
@@ -79,35 +79,4 @@ if(document.documentElement.classList.contains('read-mode'))try{const pdfjs=awai
 <div class="copyright"><p>© 2026 Ариэль-Эльханан Осипов</p><p>Все права защищены.</p></div>
 <nav aria-label="Нижнее меню"><a href="privacy.html">Конфиденциальность</a><a href="./">Об авторе</a><a href="books.html">Книги</a><a href="video.html">Видео</a><a href="publications.html">Публикации</a><a href="vopros-otvet.html">Вопрос — ответ</a><a href="contact.html">Контакты</a></nav>
 </div></footer>
-<script>
-(function(){
-  const cover = document.querySelector('.book-grid .cover-stage');
-  if (!cover) return;
-  const url = encodeURIComponent('https://ae-osipov.github.io/books.html#rcdc-245222');
-  const css = document.createElement('link');
-  css.rel = 'stylesheet';
-  css.href = 'https://api.reactioncount.com/api/counts.css?url=' + url;
-  document.head.appendChild(css);
-  cover.style.display = 'flex';
-  cover.style.flexDirection = 'column';
-  cover.style.alignItems = 'center';
-  const rating = document.createElement('div');
-  rating.className = 'reaction-counter';
-  rating.style.cssText = 'width:100%;margin:20px auto;text-align:center;';
-  rating.innerHTML = `
-    <h3 style="text-align:center;margin:0 0 15px;">Оцените книгу</h3>
-    <form id="rcdc-245222" method="post" action="https://api.reactioncount.com/api/reaction?url=${url}" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-      <button type="submit" name="reaction" value="rcdc-245222-a" style="padding:12px 4px;border:1px solid #b49a65;border-radius:8px;background:#fff;color:#222;cursor:pointer;font:inherit;">
-        <span style="display:block;font-size:26px;">👎</span>
-        <span>Не нравится</span>
-        <span class="rcdc-count" id="rcdc-245222-a-count"></span>
-      </button>
-      <button type="submit" name="reaction" value="rcdc-245222-b" style="padding:12px 4px;border:1px solid #b49a65;border-radius:8px;background:#fff;color:#222;cursor:pointer;font:inherit;">
-        <span style="display:block;font-size:26px;">👍</span>
-        <span>Нравится</span>
-        <span class="rcdc-count" id="rcdc-245222-b-count"></span>
-      </button>
-    </form>`;
-  cover.appendChild(rating);
-})();
-</script></body></html>
+<script>(function(){var url=encodeURIComponent('https://ae-osipov.github.io/books.html#rcdc-245222');var css=document.createElement('link');css.rel='stylesheet';css.href='https://api.reactioncount.com/api/counts.css?url='+url;document.head.appendChild(css);})();</script></body></html>
