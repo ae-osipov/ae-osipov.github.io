@@ -27,7 +27,7 @@ for t in config['topics']:
  for name,(title,desc,body,head) in items.items():
   terms=[norm(x) for x in t['terms'] if norm(x)]
   score=sum(4 for x in terms if x in head)+sum(min(body.count(x),3) for x in terms)
-  if name in t['seed'] or score>=4 or (t.get('section') in sections.get(name,set())): matches.append(name)
+  if name in t['seed']: matches.append(name)
  if matches: groups[t['id']]=(t,matches)
 # Identical result sets share one landing page; aliases remain visible in catalog.
 sets={}; targets={}; pages={}
@@ -85,7 +85,7 @@ for name in items:
     if links:
         tags = ' · '.join(
             f'<a href="{esc(url)}">{esc(label)}</a>'
-            for url, label in list(links.items())[:5])
+            for url, label in links.items())
         block = (
             '<!-- article-topics-start -->'
             '<nav aria-label="Темы публикации" '
